@@ -64,7 +64,7 @@ export default function Hero() {
         <div className="lg:col-span-6 relative animate-fade-up delay-200">
           <div className="relative aspect-[5/6] w-full">
             <img
-              src="https://images.unsplash.com/photo-1641901960200-1e878f0cbf63?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxpbGx1c3RyYXRvciUyMHBvcnRyYWl0JTIwYmxhY2slMjBhbmQlMjB3aGl0ZXxlbnwwfHx8fDE3ODE0MDU0Mzd8MA&ixlib=rb-4.1.0&q=85"
+              src="/works/img-000.jpg"
               alt="Martí Riba ilustrador retratado en blanco y negro"
               className="w-full h-full object-cover hero-portrait"
               data-testid="hero-portrait"
