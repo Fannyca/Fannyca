@@ -47,6 +47,24 @@
     "title": "Galería de obras",
     "subtitle": "Una selección de retratos editoriales, exploraciones personales y proyectos para marcas."
   },
+  "story": {
+    "kicker": "CONOCE MI HISTORIA",
+    "title": "Del arte sin cajón al retrato que se queda en la memoria.",
+    "paragraphs": [
+      "Durante años, las caricaturas geométricas de Martí dormían en un cajón en Barcelona. De día publicista, de noche ilustrador. Hasta que alguien creyó en él antes que él mismo y le pidió que las sacara a la luz.",
+      "Su primera colaboración profesional fue en la revista Man, donde sus retratos de personajes icónicos tuvieron una acogida inmediata. Desde entonces, ha publicado en medios de España y México, ha trabajado con festivales como el de Sitges y ha entregado obras a personalidades como Carles Puyol o Donald Sutherland.",
+      "Cada retrato nace de un proceso lento: escucha, boceto, ritmo y simbología. Líneas rigurosamente ordenadas que capturan la esencia de quien las observa. No se trata de dibujar — se trata de hacer que algo se quede en la memoria.",
+      "Hoy combina el día publicitario con noches dedicadas a sus criaturas creativas. Y sueña con una exposición de sus mejores caricaturas, firmadas por todos los personajes que las han ido recibiendo a lo largo de los años."
+    ],
+    "milestones": [
+      { "year": "INICIOS", "title": "El arte en el cajón",      "desc": "Caricaturas hechas de noche que se guardaban sin enseñar a nadie." },
+      { "year": "REVISTA MAN", "title": "Primera publicación",  "desc": "El salto profesional como ilustrador en una revista de tirada nacional." },
+      { "year": "MÉXICO",   "title": "Día Siete · El Informador", "desc": "Expansión internacional con colaboraciones editoriales en México DF y Guadalajara." },
+      { "year": "SITGES",   "title": "Festival de Cine",         "desc": "Ilustraciones para el Festival Internacional de Cinema de Sitges." },
+      { "year": "ICONOS",   "title": "Caricaturas firmadas",     "desc": "Obras entregadas a personajes como Carles Puyol y Donald Sutherland." },
+      { "year": "HOY",      "title": "Estudio Martí Riba",       "desc": "Encargos editoriales, branding y piezas únicas desde Barcelona." }
+    ]
+  },
   "process": {
     "kicker": "PROCESO",
     "title": "Del trazo al alma.",

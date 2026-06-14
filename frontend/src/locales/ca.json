@@ -47,6 +47,24 @@
     "title": "Galeria d'obres",
     "subtitle": "Una selecció de retrats editorials, exploracions personals i projectes per a marques."
   },
+  "story": {
+    "kicker": "CONEIX LA MEVA HISTÒRIA",
+    "title": "De l'art sense calaix al retrat que es queda a la memòria.",
+    "paragraphs": [
+      "Durant anys, les caricatures geomètriques d'en Martí dormien en un calaix a Barcelona. De dia publicista, de nit il·lustrador. Fins que algú va creure en ell abans que ell mateix i li va demanar que les tragués a la llum.",
+      "La seva primera col·laboració professional va ser a la revista Man, on els seus retrats de personatges icònics van tenir una acollida immediata. Des d'aleshores ha publicat a Espanya i Mèxic, ha treballat amb festivals com el de Sitges i ha entregat obres a personalitats com en Carles Puyol o Donald Sutherland.",
+      "Cada retrat neix d'un procés lent: escolta, esbós, ritme i simbologia. Línies rigorosament ordenades que capturen l'essència de qui les mira. No es tracta de dibuixar — es tracta de fer que alguna cosa es quedi a la memòria.",
+      "Avui combina el dia publicitari amb nits dedicades a les seves criatures creatives. I somia amb una exposició de les seves millors caricatures, signades per tots els personatges que les han anat rebent al llarg dels anys."
+    ],
+    "milestones": [
+      { "year": "INICIS",   "title": "L'art al calaix",          "desc": "Caricatures fetes de nit que es guardaven sense ensenyar a ningú." },
+      { "year": "REVISTA MAN", "title": "Primera publicació",    "desc": "El salt professional com a il·lustrador en una revista de tirada nacional." },
+      { "year": "MÈXIC",    "title": "Día Siete · El Informador", "desc": "Expansió internacional amb col·laboracions editorials a Mèxic DF i Guadalajara." },
+      { "year": "SITGES",   "title": "Festival de Cinema",       "desc": "Il·lustracions per al Festival Internacional de Cinema de Sitges." },
+      { "year": "ICONES",   "title": "Caricatures signades",     "desc": "Obres entregades a personatges com en Carles Puyol i Donald Sutherland." },
+      { "year": "AVUI",     "title": "Estudi Martí Riba",        "desc": "Encàrrecs editorials, branding i peces úniques des de Barcelona." }
+    ]
+  },
   "process": {
     "kicker": "PROCÉS",
     "title": "Del traç a l'ànima.",

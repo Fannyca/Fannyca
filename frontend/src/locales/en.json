@@ -47,6 +47,24 @@
     "title": "Gallery of works",
     "subtitle": "A selection of editorial portraits, personal explorations and brand projects."
   },
+  "story": {
+    "kicker": "DISCOVER MY STORY",
+    "title": "From hidden drawings to portraits that stay in your memory.",
+    "paragraphs": [
+      "For years, Martí's geometric caricatures slept in a drawer in Barcelona. Adman by day, illustrator by night. Until someone believed in him before he did and asked him to bring them into the light.",
+      "His first professional collaboration was in Man magazine, where his portraits of iconic characters were welcomed instantly. Since then he has published in Spain and Mexico, worked with festivals like Sitges and delivered original pieces to figures such as Carles Puyol or Donald Sutherland.",
+      "Each portrait grows from a slow process: listening, sketching, rhythm and symbolism. Rigorously ordered lines that capture the essence of whoever looks at them. It's not about drawing — it's about making something stay in your memory.",
+      "Today he combines his advertising day with nights devoted to his creative creatures. And he dreams of a show with his best caricatures, signed by every character that has received them through the years."
+    ],
+    "milestones": [
+      { "year": "BEGINNINGS", "title": "Art in the drawer",     "desc": "Late-night caricatures kept hidden from everyone." },
+      { "year": "MAN MAGAZINE", "title": "First publication",   "desc": "His professional leap as an illustrator in a national magazine." },
+      { "year": "MEXICO",   "title": "Día Siete · El Informador", "desc": "International expansion with editorial work in Mexico City and Guadalajara." },
+      { "year": "SITGES",   "title": "Film Festival",            "desc": "Illustrations for the International Sitges Film Festival." },
+      { "year": "ICONS",    "title": "Signed caricatures",       "desc": "Original pieces delivered to figures like Carles Puyol and Donald Sutherland." },
+      { "year": "TODAY",    "title": "Studio Martí Riba",        "desc": "Editorial commissions, branding and unique pieces from Barcelona." }
+    ]
+  },
   "process": {
     "kicker": "PROCESS",
     "title": "From line to soul.",
