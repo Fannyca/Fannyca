@@ -7,6 +7,7 @@ import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import SEO from "../components/SEO";
 
 /**
  * Renderiza una página legal a partir de su clave de traducción raíz.
@@ -14,12 +15,14 @@ import Footer from "../components/Footer";
  */
 export default function LegalPage({ rootKey }) {
   const { t } = useTranslation();
-  // Al entrar a una página legal, hacemos scroll al inicio.
   useEffect(() => { window.scrollTo(0, 0); }, [rootKey]);
 
   const sections = t(`${rootKey}.sections`, { returnObjects: true });
+  // Mapeo de path SEO por clave
+  const pathMap = { privacyPolicy: "/privacidad", cookiesPolicy: "/cookies", legalNotice: "/aviso-legal" };
   return (
     <div className="bg-[var(--ink)] text-[var(--cream)] min-h-screen">
+      <SEO pageTitle={t(`${rootKey}.title`)} pageDescription={t(`${rootKey}.intro`)} path={pathMap[rootKey] || "/"} />
       <Navbar />
       <article className="max-w-[900px] mx-auto px-6 lg:px-12 pt-[140px] pb-24">
         <Link to="/" className="inline-flex items-center gap-2 text-[11px] tracking-[0.32em] text-[var(--gold)] hover:text-[var(--cream)] mb-12">

@@ -1,27 +1,119 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#000000" />
-        <meta name="description" content="A product of emergent.sh" />
+        <meta name="theme-color" content="#0A0A0A" />
+
+        <!-- ===== SEO base ===== -->
+        <title>Martí Riba · Ilustrador editorial en Barcelona</title>
+        <meta name="description" content="Estudio del ilustrador Martí Riba en Barcelona. Caricaturas geométricas, ilustración editorial, branding visual y retratos a tinta para libros, revistas y marcas." />
+        <meta name="keywords" content="ilustrador, ilustrador Barcelona, ilustración editorial, caricaturas, retrato, branding visual, Martí Riba, ilustrador editorial, illustration Barcelona, Catalonia illustrator" />
+        <meta name="author" content="Martí Riba" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <link rel="canonical" href="https://martiriba.com/" />
+
+        <!-- ===== Hreflang multilingüe ===== -->
+        <link rel="alternate" hreflang="es" href="https://martiriba.com/" />
+        <link rel="alternate" hreflang="ca" href="https://martiriba.com/" />
+        <link rel="alternate" hreflang="en" href="https://martiriba.com/" />
+        <link rel="alternate" hreflang="x-default" href="https://martiriba.com/" />
+
+        <!-- ===== Open Graph ===== -->
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="es_ES" />
+        <meta property="og:locale:alternate" content="ca_ES" />
+        <meta property="og:locale:alternate" content="en_US" />
+        <meta property="og:site_name" content="Martí Riba" />
+        <meta property="og:title" content="Martí Riba · Ilustrador editorial en Barcelona" />
+        <meta property="og:description" content="Ilustraciones que cuentan historias, transmiten emociones y dejan huella. Estudio en Barcelona." />
+        <meta property="og:url" content="https://martiriba.com/" />
+        <meta property="og:image" content="https://martiriba.com/works/marti-hero.jpg" />
+        <meta property="og:image:alt" content="Martí Riba ilustrador en su estudio" />
+
+        <!-- ===== Twitter Card ===== -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Martí Riba · Ilustrador editorial en Barcelona" />
+        <meta name="twitter:description" content="Caricaturas geométricas, ilustración editorial y branding desde Barcelona." />
+        <meta name="twitter:image" content="https://martiriba.com/works/marti-hero.jpg" />
+
+        <!-- ===== GEO SEO (Local) ===== -->
+        <meta name="geo.region" content="ES-CT" />
+        <meta name="geo.placename" content="Barcelona, Catalunya, España" />
+        <meta name="geo.position" content="41.3851;2.1734" />
+        <meta name="ICBM" content="41.3851, 2.1734" />
+
+        <!-- ===== JSON-LD: Person + LocalBusiness + WebSite ===== -->
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Person",
+              "@id": "https://martiriba.com/#person",
+              "name": "Martí Riba",
+              "jobTitle": "Ilustrador editorial",
+              "url": "https://martiriba.com/",
+              "image": "https://martiriba.com/works/marti-hero.jpg",
+              "sameAs": [
+                "https://www.linkedin.com/in/martiriba",
+                "https://www.instagram.com/martiriba",
+                "https://www.behance.net/martiriba",
+                "https://www.facebook.com/martiriba",
+                "https://www.tiktok.com/@martiriba"
+              ],
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Barcelona",
+                "addressRegion": "Catalunya",
+                "addressCountry": "ES"
+              },
+              "knowsAbout": ["Ilustración editorial", "Caricatura geométrica", "Branding visual", "Retrato a tinta"]
+            },
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://martiriba.com/#studio",
+              "name": "Estudio Martí Riba",
+              "image": "https://martiriba.com/works/marti-hero.jpg",
+              "url": "https://martiriba.com/",
+              "email": "hola@martiriba.com",
+              "priceRange": "€€€",
+              "founder": { "@id": "https://martiriba.com/#person" },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Barcelona",
+                "addressRegion": "Catalunya",
+                "postalCode": "08001",
+                "addressCountry": "ES"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 41.3851,
+                "longitude": 2.1734
+              },
+              "areaServed": ["España", "Catalunya", "Europa", "Worldwide"],
+              "openingHoursSpecification": [{
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+                "opens": "10:00",
+                "closes": "19:00"
+              }]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://martiriba.com/#website",
+              "url": "https://martiriba.com/",
+              "name": "Martí Riba",
+              "inLanguage": ["es-ES","ca-ES","en-US"],
+              "publisher": { "@id": "https://martiriba.com/#person" }
+            }
+          ]
+        }
+        </script>
+
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet" />
-        <!--
-        manifest.json provides metadata used when your web app is installed on a
-        user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-        -->
-        <!--
-        Notice the use of %PUBLIC_URL% in the tags above.
-        It will be replaced with the URL of the `public` folder during the build.
-        Only files inside the `public` folder can be referenced from the HTML.
-
-        Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-        work correctly both with client-side routing and a non-root public URL.
-        Learn how to configure a non-root public URL by running `npm run build`.
-        -->
-        <title>Emergent | Fullstack App</title>
         <script>window.addEventListener("error",function(e){if(e.error instanceof DOMException&&e.error.name==="DataCloneError"&&e.message&&e.message.includes("PerformanceServerTiming")){e.stopImmediatePropagation();e.preventDefault()}},true);</script>
         <script src="https://assets.emergent.sh/scripts/emergent-main.js"></script>
     </head>

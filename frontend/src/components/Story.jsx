@@ -35,7 +35,7 @@ export default function Story() {
               <p
                 key={i}
                 data-testid={`story-p-${i}`}
-                className={`text-[15px] leading-[1.8] text-[#cbbf9c] ${i === 0 ? "font-serif-ed text-[20px] italic text-[var(--cream)] md:col-span-2" : ""}`}
+                className={`text-[15px] leading-[1.8] text-[#cbbf9c] text-justify ${i === 0 ? "font-serif-ed text-[20px] italic text-[var(--cream)] md:col-span-2" : ""}`}
               >
                 {p}
               </p>

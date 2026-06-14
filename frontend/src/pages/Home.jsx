@@ -16,6 +16,7 @@ import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 import FloatingChat from "../components/FloatingChat";
 import CustomCursor from "../components/CustomCursor";
+import SEO from "../components/SEO";
 import { api } from "../lib/api";
 
 export default function Home() {
@@ -36,6 +37,7 @@ export default function Home() {
 
   return (
     <div data-testid="home-page" className="film-grain vignette">
+      <SEO path="/" />
       <CustomCursor />
       <Navbar />
       <Hero />            {/* 1. INICIO */}
