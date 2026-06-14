@@ -12,6 +12,7 @@ import Gallery from "../components/Gallery";
 import Process from "../components/Process";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
+import FloatingChat from "../components/FloatingChat";    // Botones flotantes WhatsApp + Telegram
 import { api } from "../lib/api";                          // Cliente axios
 
 export default function Home() {
@@ -44,6 +45,7 @@ export default function Home() {
       <Process />
       <Contact />
       <Footer />
+      <FloatingChat />
     </div>
   );
 }
