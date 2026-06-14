@@ -26,6 +26,8 @@
     "cta": "CONOCE MI HISTORIA"
   },
   "pillars": {
+    "p0Title": "MARCA PERSONAL",
+    "p0Body": "Construyo la identidad visual de personas y profesionales que quieren destacar.",
     "p1Title": "ILUSTRACIÓN EDITORIAL",
     "p1Body": "Libros, revistas y publicaciones que conectan.",
     "p2Title": "BRANDING VISUAL",
@@ -96,7 +98,7 @@
     "successDetail": "Te responderé en 24-48h.",
     "error": "No se ha podido enviar. Inténtalo de nuevo.",
     "another": "Enviar otro mensaje",
-    "types": ["Ilustración editorial", "Branding visual", "Retrato personal", "Pieza única / Encargo", "Otro"],
+    "types": ["Marca personal", "Ilustración editorial", "Branding visual", "Retrato personal", "Pieza única / Encargo", "Otro"],
     "budgets": ["< 500€", "500€ – 1.500€", "1.500€ – 5.000€", "+ 5.000€", "A definir"]
   },
   "footer": {

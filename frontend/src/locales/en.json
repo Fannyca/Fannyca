@@ -26,6 +26,8 @@
     "cta": "DISCOVER MY STORY"
   },
   "pillars": {
+    "p0Title": "PERSONAL BRANDING",
+    "p0Body": "I build the visual identity of people and professionals who want to stand out.",
     "p1Title": "EDITORIAL ILLUSTRATION",
     "p1Body": "Books, magazines and publications that connect.",
     "p2Title": "VISUAL BRANDING",
@@ -96,7 +98,7 @@
     "successDetail": "I'll get back to you within 24-48h.",
     "error": "Could not send. Please try again.",
     "another": "Send another message",
-    "types": ["Editorial illustration", "Visual branding", "Personal portrait", "One-of-a-kind piece", "Other"],
+    "types": ["Personal branding", "Editorial illustration", "Visual branding", "Personal portrait", "One-of-a-kind piece", "Other"],
     "budgets": ["< €500", "€500 – €1,500", "€1,500 – €5,000", "+ €5,000", "To be defined"]
   },
   "footer": {

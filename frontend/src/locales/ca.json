@@ -26,6 +26,8 @@
     "cta": "CONEIX LA MEVA HISTÒRIA"
   },
   "pillars": {
+    "p0Title": "MARCA PERSONAL",
+    "p0Body": "Construeixo la identitat visual de persones i professionals que volen destacar.",
     "p1Title": "IL·LUSTRACIÓ EDITORIAL",
     "p1Body": "Llibres, revistes i publicacions que connecten.",
     "p2Title": "BRANDING VISUAL",
@@ -96,7 +98,7 @@
     "successDetail": "Et respondré en 24-48h.",
     "error": "No s'ha pogut enviar. Torna-ho a provar.",
     "another": "Enviar un altre missatge",
-    "types": ["Il·lustració editorial", "Branding visual", "Retrat personal", "Peça única / Encàrrec", "Altre"],
+    "types": ["Marca personal", "Il·lustració editorial", "Branding visual", "Retrat personal", "Peça única / Encàrrec", "Altre"],
     "budgets": ["< 500€", "500€ – 1.500€", "1.500€ – 5.000€", "+ 5.000€", "A definir"]
   },
   "footer": {
