@@ -49,6 +49,16 @@
     "title": "Galeria d'obres",
     "subtitle": "Una selecció de retrats editorials, exploracions personals i projectes per a marques."
   },
+  "artStyle": {
+    "kicker": "ESTIL ARTÍSTIC",
+    "titleA": "Caricatura",
+    "titleB": "geomètrica.",
+    "body": "La meva signatura és la caricatura geomètrica: línies rigorosament ordenades que redueixen un rostre o una idea a la seva essència. Treballo a tinta sobre paper, hi sumo capes digitals per a la profunditat i deixo respirar el blanc. El resultat és atemporal, sobri i reconeixible — una barreja de retrat editorial i abstracció que captura l'ànima de qui mira.",
+    "trait1": { "title": "Geometria rigorosa", "desc": "Cada forma es construeix amb ritme, proporció i ordre visual." },
+    "trait2": { "title": "Retrat essencial",  "desc": "Redueixo el rostre a allò imprescindible per revelar-ne el caràcter." },
+    "trait3": { "title": "Tinta i llum",      "desc": "Capes a tinta sobre paper amb accents daurats i blancs purs." },
+    "trait4": { "title": "Atemporal",         "desc": "Una estètica que no envelleix — pensada per quedar-se a la memòria." }
+  },
   "story": {
     "kicker": "CONEIX LA MEVA HISTÒRIA",
     "title": "De l'art sense calaix al retrat que es queda a la memòria.",

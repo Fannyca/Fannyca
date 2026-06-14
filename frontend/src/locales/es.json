@@ -49,6 +49,16 @@
     "title": "Galería de obras",
     "subtitle": "Una selección de retratos editoriales, exploraciones personales y proyectos para marcas."
   },
+  "artStyle": {
+    "kicker": "ESTILO ARTÍSTICO",
+    "titleA": "Caricatura",
+    "titleB": "geométrica.",
+    "body": "Mi firma es la caricatura geométrica: líneas rigurosamente ordenadas que reducen un rostro o una idea a su esencia. Trabajo a tinta sobre papel, sumo capas digitales para profundidad y dejo respirar el blanco. El resultado es atemporal, sobrio y reconocible — una mezcla de retrato editorial y abstracción que captura el alma de quien observa.",
+    "trait1": { "title": "Geometría rigurosa", "desc": "Cada forma se construye con ritmo, proporción y orden visual." },
+    "trait2": { "title": "Retrato esencial",  "desc": "Reduzco el rostro a lo imprescindible para revelar el carácter." },
+    "trait3": { "title": "Tinta y luz",       "desc": "Capas a tinta sobre papel con acentos dorados y blancos puros." },
+    "trait4": { "title": "Atemporal",         "desc": "Una estética que no envejece — pensada para quedarse en la memoria." }
+  },
   "story": {
     "kicker": "CONOCE MI HISTORIA",
     "title": "Del arte sin cajón al retrato que se queda en la memoria.",

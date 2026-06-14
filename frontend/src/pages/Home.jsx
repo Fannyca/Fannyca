@@ -7,6 +7,7 @@ import Hero from "../components/Hero";
 import Marquee from "../components/Marquee";
 import About from "../components/About";
 import Story from "../components/Story";
+import StyleSection from "../components/StyleSection";    // Sección dedicada al estilo artístico
 import Pillars from "../components/Pillars";
 import Clients from "../components/Clients";
 import Quote from "../components/Quote";
@@ -45,9 +46,10 @@ export default function Home() {
       <About />           {/* 2. SOBRE MÍ — intro */}
       <Story />           {/* 3. Conoce mi historia */}
       <Gallery artworks={artworks} />  {/* 4. TRABAJOS — con lightbox */}
+      <StyleSection artworks={artworks} />  {/* Estilo artístico — caricatura geométrica */}
       <Marquee />         {/* Segundo paso de la cinta */}
       <Process />         {/* 5. PROCESO */}
-      <Pillars />         {/* 6. ESTILO */}
+      <Pillars />         {/* 6. ESTILO (servicios / pilares) */}
       <Quote />           {/* Cita destacada */}
       <Clients />         {/* Han confiado en mi trabajo */}
       <Contact />         {/* 7. CONTACTO */}

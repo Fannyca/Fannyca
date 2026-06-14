@@ -49,6 +49,16 @@
     "title": "Gallery of works",
     "subtitle": "A selection of editorial portraits, personal explorations and brand projects."
   },
+  "artStyle": {
+    "kicker": "ARTISTIC STYLE",
+    "titleA": "Geometric",
+    "titleB": "caricature.",
+    "body": "My signature is the geometric caricature: rigorously ordered lines that reduce a face or an idea to its essence. I work with ink on paper, add digital layers for depth, and let white breathe. The result is timeless, sober and recognisable — a blend of editorial portrait and abstraction that captures the soul of whoever looks.",
+    "trait1": { "title": "Rigorous geometry", "desc": "Every shape is built with rhythm, proportion and visual order." },
+    "trait2": { "title": "Essential portrait", "desc": "I reduce a face to the essential to reveal its character." },
+    "trait3": { "title": "Ink and light",     "desc": "Layered ink on paper with gold accents and pure whites." },
+    "trait4": { "title": "Timeless",          "desc": "An aesthetic that does not age — meant to stay in your memory." }
+  },
   "story": {
     "kicker": "DISCOVER MY STORY",
     "title": "From hidden drawings to portraits that stay in your memory.",
