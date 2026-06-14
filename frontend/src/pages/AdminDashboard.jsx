@@ -27,14 +27,14 @@ function ArtworkForm({ initial, onSubmit, onCancel }) {
     onSubmit(payload);
   };
   return (
-    <form onSubmit={submit} data-testid="artwork-form" className="grid grid-cols-1 md:grid-cols-2 gap-4 bg-white border border-[var(--border-ed)] p-6 mb-8">
-      <input className="input-ed" placeholder="Título" value={data.title} onChange={change("title")} required data-testid="aw-title" />
-      <input className="input-ed" placeholder="Sujeto" value={data.subject || ""} onChange={change("subject")} data-testid="aw-subject" />
-      <input className="input-ed md:col-span-2" placeholder="URL imagen" value={data.image_url} onChange={change("image_url")} required data-testid="aw-image" />
-      <input className="input-ed" placeholder="Categoría (editorial/branding/personal)" value={data.category} onChange={change("category")} data-testid="aw-category" />
-      <input className="input-ed" placeholder="Año" value={data.year || ""} onChange={change("year")} data-testid="aw-year" />
-      <input className="input-ed" placeholder="Orden" value={data.order} onChange={change("order")} data-testid="aw-order" />
-      <textarea className="input-ed md:col-span-2" placeholder="Descripción" rows={3} value={data.description || ""} onChange={change("description")} data-testid="aw-desc" />
+    <form onSubmit={submit} data-testid="artwork-form" className="grid grid-cols-1 md:grid-cols-2 gap-4 bg-[var(--ink-soft)] border border-[var(--border-ed)] p-6 mb-8">
+      <input className="input-ed-dark" placeholder="Título" value={data.title} onChange={change("title")} required data-testid="aw-title" />
+      <input className="input-ed-dark" placeholder="Sujeto" value={data.subject || ""} onChange={change("subject")} data-testid="aw-subject" />
+      <input className="input-ed-dark md:col-span-2" placeholder="URL imagen" value={data.image_url} onChange={change("image_url")} required data-testid="aw-image" />
+      <input className="input-ed-dark" placeholder="Categoría (editorial/branding/personal)" value={data.category} onChange={change("category")} data-testid="aw-category" />
+      <input className="input-ed-dark" placeholder="Año" value={data.year || ""} onChange={change("year")} data-testid="aw-year" />
+      <input className="input-ed-dark" placeholder="Orden" value={data.order} onChange={change("order")} data-testid="aw-order" />
+      <textarea className="input-ed-dark md:col-span-2" placeholder="Descripción" rows={3} value={data.description || ""} onChange={change("description")} data-testid="aw-desc" />
       <div className="md:col-span-2 flex gap-3">
         <button type="submit" className="btn-ink" data-testid="aw-save">{t("admin.save")}</button>
         <button type="button" onClick={onCancel} className="btn-ghost-gold" data-testid="aw-cancel">{t("admin.cancel")}</button>
@@ -113,9 +113,9 @@ export default function AdminDashboard() {
   const onLogout = async () => { await logout(); navigate("/admin/login", { replace: true }); };
 
   return (
-    <div className="min-h-screen bg-[var(--cream)]">
+    <div className="min-h-screen bg-[var(--ink)] text-[var(--cream)]">
       {/* Cabecera del panel */}
-      <header className="bg-[var(--ink)] text-[var(--cream)]">
+      <header className="bg-[var(--ink-soft)] text-[var(--cream)] border-b border-[var(--border-ed)]">
         <div className="max-w-[1600px] mx-auto px-6 lg:px-12 py-5 flex items-center justify-between">
           <div className="font-serif-ed tracking-[0.18em] text-[var(--gold)]">MARTÍ RIBA · {t("admin.dashboard")}</div>
           <div className="flex items-center gap-4">
@@ -133,14 +133,14 @@ export default function AdminDashboard() {
           <button
             data-testid="tab-artworks"
             onClick={() => setTab("artworks")}
-            className={`px-5 py-3 text-[12px] tracking-[0.28em] flex items-center gap-2 ${tab === "artworks" ? "border-b-2 border-[var(--gold)] text-[var(--ink)]" : "text-[#7a705a]"}`}
+            className={`px-5 py-3 text-[12px] tracking-[0.28em] flex items-center gap-2 ${tab === "artworks" ? "border-b-2 border-[var(--gold)] text-[var(--cream)]" : "text-[#7a705a]"}`}
           >
             <ImageIcon className="w-4 h-4" /> {t("admin.artworks")} ({artworks.length})
           </button>
           <button
             data-testid="tab-messages"
             onClick={() => setTab("messages")}
-            className={`px-5 py-3 text-[12px] tracking-[0.28em] flex items-center gap-2 ${tab === "messages" ? "border-b-2 border-[var(--gold)] text-[var(--ink)]" : "text-[#7a705a]"}`}
+            className={`px-5 py-3 text-[12px] tracking-[0.28em] flex items-center gap-2 ${tab === "messages" ? "border-b-2 border-[var(--gold)] text-[var(--cream)]" : "text-[#7a705a]"}`}
           >
             <Inbox className="w-4 h-4" /> {t("admin.messages")} ({messages.length})
           </button>
@@ -162,19 +162,19 @@ export default function AdminDashboard() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
               {artworks.map((a) => (
-                <div key={a.id} data-testid={`admin-aw-${a.id}`} className="bg-white border border-[var(--border-ed)] flex">
+                <div key={a.id} data-testid={`admin-aw-${a.id}`} className="bg-[var(--ink-soft)] border border-[var(--border-ed)] flex">
                   <img src={a.image_url} alt={a.title} className="w-28 h-32 object-cover" />
                   <div className="flex-1 p-4 flex flex-col justify-between">
                     <div>
                       <div className="text-[10px] tracking-[0.28em] text-[var(--gold)] uppercase">{a.category}</div>
-                      <div className="font-serif-ed text-lg text-[var(--ink)]">{a.title}</div>
+                      <div className="font-serif-ed text-lg text-[var(--cream)]">{a.title}</div>
                       <div className="text-[11px] text-[#7a705a]">{a.year} · orden {a.order}</div>
                     </div>
                     <div className="flex gap-2 mt-2">
-                      <button onClick={() => { setEditing(a); setCreating(false); }} data-testid={`edit-${a.id}`} className="text-[11px] tracking-[0.2em] flex items-center gap-1 px-2 py-1 border border-[var(--border-ed)] hover:border-[var(--gold)]">
+                      <button onClick={() => { setEditing(a); setCreating(false); }} data-testid={`edit-${a.id}`} className="text-[11px] tracking-[0.2em] flex items-center gap-1 px-2 py-1 border border-[var(--border-ed)] hover:border-[var(--gold)] text-[var(--cream)]">
                         <Pencil className="w-3 h-3" /> {t("admin.edit")}
                       </button>
-                      <button onClick={() => handleDelete(a.id)} data-testid={`delete-${a.id}`} className="text-[11px] tracking-[0.2em] flex items-center gap-1 px-2 py-1 border border-[var(--border-ed)] hover:border-red-600 hover:text-red-600">
+                      <button onClick={() => handleDelete(a.id)} data-testid={`delete-${a.id}`} className="text-[11px] tracking-[0.2em] flex items-center gap-1 px-2 py-1 border border-[var(--border-ed)] hover:border-red-500 text-[var(--cream)] hover:text-red-500">
                         <Trash2 className="w-3 h-3" /> {t("admin.delete")}
                       </button>
                     </div>
@@ -191,14 +191,14 @@ export default function AdminDashboard() {
               <div className="text-[#7a705a] text-sm">Sin mensajes aún.</div>
             )}
             {messages.map((m) => (
-              <div key={m.id} data-testid={`msg-${m.id}`} className="bg-white border border-[var(--border-ed)] p-5">
+              <div key={m.id} data-testid={`msg-${m.id}`} className="bg-[var(--ink-soft)] border border-[var(--border-ed)] p-5">
                 <div className="flex flex-wrap items-baseline gap-3 mb-2">
-                  <div className="font-serif-ed text-lg text-[var(--ink)]">{m.name}</div>
+                  <div className="font-serif-ed text-lg text-[var(--cream)]">{m.name}</div>
                   <a href={`mailto:${m.email}`} className="text-[12px] text-[var(--gold)]">{m.email}</a>
                   <div className="text-[11px] text-[#7a705a] ml-auto">{new Date(m.created_at).toLocaleString()}</div>
                 </div>
-                {m.subject && <div className="text-[12px] tracking-[0.18em] uppercase mb-2 text-[#3b3528]">{m.subject}</div>}
-                <p className="text-[14px] leading-[1.7] text-[#3b3528] whitespace-pre-wrap">{m.message}</p>
+                {m.subject && <div className="text-[12px] tracking-[0.18em] uppercase mb-2 text-[#cbbf9c]">{m.subject}</div>}
+                <p className="text-[14px] leading-[1.7] text-[#cbbf9c] whitespace-pre-wrap">{m.message}</p>
               </div>
             ))}
           </div>

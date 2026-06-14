@@ -13,15 +13,15 @@ export default function Process() {
     <section
       id="process"
       data-testid="process-section"
-      className="bg-[var(--cream)] border-t border-[var(--border-ed)] py-20 lg:py-28"
+      className="bg-[var(--ink)] text-[var(--cream)] border-t border-[var(--border-ed)] py-20 lg:py-28"
     >
       <div className="max-w-[1600px] mx-auto px-6 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-4">
-            <div className="text-[11px] tracking-[0.42em] text-[var(--ink)] mb-6 line-ink">
+            <div className="text-[11px] tracking-[0.42em] text-[var(--cream)] mb-6 line-cream">
               {t("process.kicker")}
             </div>
-            <h2 className="font-serif-ed text-[44px] lg:text-[60px] leading-[1] text-[var(--ink)]">
+            <h2 className="font-serif-ed text-[44px] lg:text-[60px] leading-[1] text-[var(--cream)]">
               {t("process.title")}
             </h2>
           </div>
@@ -36,10 +36,10 @@ export default function Process() {
                   <div className="text-[11px] tracking-[0.42em] text-[var(--gold)] mb-3">
                     {s.n}
                   </div>
-                  <div className="font-serif-ed text-[26px] mb-2 text-[var(--ink)]">
+                  <div className="font-serif-ed text-[26px] mb-2 text-[var(--cream)]">
                     {s.t}
                   </div>
-                  <p className="text-[14px] leading-[1.7] text-[#3b3528] max-w-[360px]">
+                  <p className="text-[14px] leading-[1.7] text-[#cbbf9c] max-w-[360px]">
                     {s.d}
                   </p>
                 </div>

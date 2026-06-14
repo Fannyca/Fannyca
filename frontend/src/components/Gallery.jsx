@@ -10,22 +10,22 @@ export default function Gallery({ artworks = [] }) {
     <section
       id="works"
       data-testid="gallery-section"
-      className="bg-[var(--cream)] py-20 lg:py-28"
+      className="bg-[var(--ink)] text-[var(--cream)] py-20 lg:py-28"
     >
       <div className="max-w-[1600px] mx-auto px-6 lg:px-12">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-14">
           <div>
-            <div className="text-[11px] tracking-[0.42em] text-[var(--ink)] mb-6 line-ink">
+            <div className="text-[11px] tracking-[0.42em] text-[var(--cream)] mb-6 line-cream">
               {t("works.kicker")}
             </div>
             <h2
               data-testid="gallery-title"
-              className="font-serif-ed text-[48px] lg:text-[68px] leading-[1] tracking-[-0.01em] text-[var(--ink)]"
+              className="font-serif-ed text-[48px] lg:text-[68px] leading-[1] tracking-[-0.01em] text-[var(--cream)]"
             >
               {t("works.title")}
             </h2>
           </div>
-          <p className="max-w-[480px] text-[15px] leading-[1.7] text-[#3b3528]">
+          <p className="max-w-[480px] text-[15px] leading-[1.7] text-[#cbbf9c]">
             {t("works.subtitle")}
           </p>
         </div>

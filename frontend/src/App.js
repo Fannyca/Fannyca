@@ -22,7 +22,7 @@ export default function App() {
             <Route path="/admin" element={<AdminDashboard />} />
           </Routes>
         </BrowserRouter>
-        <Toaster position="bottom-right" theme="light" richColors />
+        <Toaster position="bottom-right" theme="dark" richColors />
       </AuthProvider>
     </div>
   );

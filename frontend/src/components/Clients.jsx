@@ -20,13 +20,13 @@ export default function Clients() {
   return (
     <section
       data-testid="clients-section"
-      className="bg-[var(--cream)] py-16 lg:py-20 border-t border-[var(--border-ed)]"
+      className="bg-[var(--ink)] text-[var(--cream)] py-16 lg:py-20 border-t border-[var(--border-ed)]"
     >
       <div className="max-w-[1600px] mx-auto px-6 lg:px-12">
-        <div className="text-[11px] tracking-[0.42em] text-[var(--ink)] mb-12">
+        <div className="text-[11px] tracking-[0.42em] text-[var(--cream)] mb-12 line-cream">
           {t("clients.kicker")}
         </div>
-        <div className="flex flex-wrap items-center gap-x-14 gap-y-8 text-[var(--ink)]">
+        <div className="flex flex-wrap items-center gap-x-14 gap-y-8 text-[var(--cream)]">
           {CLIENTS.map((c) => (
             <span key={c.name} className={c.cls} data-testid={`client-${c.name}`}>
               {c.name}

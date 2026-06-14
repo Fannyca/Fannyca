@@ -36,13 +36,13 @@ export default function Navbar() {
       data-testid="site-header"
       className="fixed top-0 left-0 right-0 z-50"
     >
-      <div className="bg-[var(--cream)]/85 backdrop-blur-md border-b border-[var(--border-ed)]">
+      <div className="bg-[var(--ink)]/90 backdrop-blur-md border-b border-[var(--border-ed)]">
         <div className="max-w-[1600px] mx-auto flex items-stretch h-[80px]">
           {/* === Logo en caja negra a la izquierda === */}
           <Link
             to="/"
             data-testid="logo-link"
-            className="bg-[var(--ink)] text-[var(--cream)] flex items-center justify-center px-7 -ml-0"
+            className="bg-[var(--ink-soft)] text-[var(--cream)] flex items-center justify-center px-7 -ml-0 border-r border-[var(--border-ed)]"
             onClick={() => setOpen(false)}
           >
             <div className="font-serif-ed leading-none text-center">
@@ -75,8 +75,8 @@ export default function Navbar() {
                   onClick={() => changeLang(lng.code)}
                   className={`flex items-center gap-1 text-[11px] tracking-[0.2em] px-2 py-1 transition-colors ${
                     i18n.language?.startsWith(lng.code)
-                      ? "text-[var(--ink)] border-b border-[var(--gold)]"
-                      : "text-[#7a705a] hover:text-[var(--ink)]"
+                      ? "text-[var(--cream)] border-b border-[var(--gold)]"
+                      : "text-[#7a705a] hover:text-[var(--cream)]"
                   }`}
                   aria-label={`Switch language to ${lng.short}`}
                 >
@@ -107,7 +107,7 @@ export default function Navbar() {
 
         {/* === Menú móvil === */}
         {open && (
-          <div className="lg:hidden border-t border-[var(--border-ed)] bg-[var(--cream)]">
+          <div className="lg:hidden border-t border-[var(--border-ed)] bg-[var(--ink)]">
             <div className="px-6 py-6 flex flex-col gap-5">
               {links.map((l) => (
                 <a
@@ -115,7 +115,7 @@ export default function Navbar() {
                   href={`/#${l.id}`}
                   data-testid={`m-nav-link-${l.id}`}
                   onClick={() => setOpen(false)}
-                  className="text-[13px] tracking-[0.28em] font-medium text-[var(--ink)]"
+                  className="text-[13px] tracking-[0.28em] font-medium text-[var(--cream)]"
                 >
                   {l.label}
                 </a>
@@ -127,7 +127,7 @@ export default function Navbar() {
                     data-testid={`m-lang-${lng.code}`}
                     onClick={() => changeLang(lng.code)}
                     className={`flex items-center gap-1 text-[12px] tracking-[0.2em] px-2 py-1 ${
-                      i18n.language?.startsWith(lng.code) ? "text-[var(--ink)] border-b border-[var(--gold)]" : "text-[#7a705a]"
+                      i18n.language?.startsWith(lng.code) ? "text-[var(--cream)] border-b border-[var(--gold)]" : "text-[#7a705a]"
                     }`}
                   >
                     <span className="text-base leading-none">{lng.flag}</span>

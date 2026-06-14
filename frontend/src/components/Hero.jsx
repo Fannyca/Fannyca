@@ -12,7 +12,7 @@ export default function Hero() {
     <section
       id="home"
       data-testid="hero-section"
-      className="relative bg-[var(--cream)] pt-[120px] pb-16 lg:pb-24 overflow-hidden"
+      className="relative bg-[var(--ink)] text-[var(--cream)] pt-[120px] pb-16 lg:pb-24 overflow-hidden"
     >
       <div className="max-w-[1600px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         {/* === Columna izquierda: kicker + título serif + subtítulo + CTA === */}
@@ -20,22 +20,22 @@ export default function Hero() {
           {/* Kicker pequeño con línea horizontal */}
           <div
             data-testid="hero-kicker"
-            className="text-[11px] tracking-[0.42em] text-[var(--ink)] mb-12 line-ink"
+            className="text-[11px] tracking-[0.42em] text-[var(--cream)] mb-12 line-cream"
           >
             {t("hero.kicker")}
           </div>
 
           {/* Paginador 01/05 en columna izquierda */}
-          <div className="absolute -left-2 top-32 hidden sm:flex flex-col items-start text-[12px] tracking-[0.32em] text-[var(--ink)]">
+          <div className="absolute -left-2 top-32 hidden sm:flex flex-col items-start text-[12px] tracking-[0.32em] text-[var(--cream)]">
             <span>{t("hero.page")}</span>
-            <span className="h-12 w-px bg-[var(--ink)] my-3" />
+            <span className="h-12 w-px bg-[var(--cream)] my-3" />
             <span>{t("hero.total")}</span>
           </div>
 
           {/* Título serif con itálica decorativa */}
           <h1
             data-testid="hero-title"
-            className="font-serif-ed text-[64px] sm:text-[88px] lg:text-[112px] leading-[0.95] tracking-[-0.02em] text-[var(--ink)] pl-0 sm:pl-16"
+            className="font-serif-ed text-[64px] sm:text-[88px] lg:text-[112px] leading-[0.95] tracking-[-0.02em] text-[var(--cream)] pl-0 sm:pl-16"
           >
             <span className="block">{t("hero.titleA")}</span>
             <span className="block italic">{t("hero.titleB")}</span>
@@ -44,7 +44,7 @@ export default function Hero() {
           {/* Subtítulo */}
           <p
             data-testid="hero-subtitle"
-            className="mt-10 max-w-[440px] text-[15px] leading-[1.7] text-[#3b3528] pl-0 sm:pl-16"
+            className="mt-10 max-w-[440px] text-[15px] leading-[1.7] text-[#cbbf9c] pl-0 sm:pl-16"
           >
             {t("hero.subtitle")}
           </p>
@@ -70,7 +70,7 @@ export default function Hero() {
               data-testid="hero-portrait"
             />
             {/* Firma decorativa del artista */}
-            <div className="absolute right-2 bottom-4 font-serif-ed italic text-[18px] text-[var(--ink-soft)]/80 select-none">
+            <div className="absolute right-2 bottom-4 font-serif-ed italic text-[18px] text-[var(--cream)]/80 select-none">
               Martí Riba.
             </div>
           </div>

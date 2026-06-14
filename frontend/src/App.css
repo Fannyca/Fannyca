@@ -1,2 +1,2 @@
 /* App.css — Estilos específicos del componente App (mínimos). */
-.App { min-height: 100vh; background: var(--cream); }
+.App { min-height: 100vh; background: var(--ink); color: var(--cream); }
