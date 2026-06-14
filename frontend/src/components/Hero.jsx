@@ -31,15 +31,8 @@ export default function Hero() {
       {/* === Contenido === */}
       <div className="relative z-10 max-w-[1600px] mx-auto px-6 lg:px-12 w-full min-h-screen flex flex-col justify-center pt-32 pb-24">
         <div className="grid grid-cols-12 gap-6 items-end">
-          {/* Paginador 01/05 */}
-          <div className="hidden md:flex col-span-1 flex-col items-start gap-3 text-[11px] tracking-[0.32em] text-[var(--cream)]/70">
-            <span className="text-[var(--gold)]">{t("hero.page")}</span>
-            <span className="h-14 w-px bg-[var(--gold)]/60" />
-            <span>{t("hero.total")}</span>
-          </div>
-
-          {/* Texto principal — ocupa más de la mitad izquierda */}
-          <div className="col-span-12 md:col-span-11 lg:col-span-8">
+          {/* Texto principal — ocupa la mitad izquierda */}
+          <div className="col-span-12 lg:col-span-8">
             <div data-testid="hero-kicker" className="text-[11px] tracking-[0.42em] text-[var(--gold)] mb-8 line-gold">
               {t("hero.kicker")}
             </div>
@@ -68,12 +61,9 @@ export default function Hero() {
       </div>
 
       {/* Firma decorativa */}
-      <div className="absolute right-8 lg:right-12 bottom-24 z-10 font-serif-ed italic text-[24px] lg:text-[36px] text-[var(--cream)]/40 select-none rotate-[-6deg]">
+      <div className="absolute right-8 lg:right-12 bottom-16 z-10 font-serif-ed italic text-[24px] lg:text-[36px] text-[var(--cream)]/40 select-none rotate-[-6deg]">
         Martí Riba.
       </div>
-
-      {/* Indicador de scroll */}
-      <div className="scroll-cue" aria-hidden="true">SCROLL</div>
     </section>
   );
 }
