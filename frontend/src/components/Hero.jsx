@@ -1,81 +1,76 @@
 // =========================================================
-// Hero.jsx — Sección principal: título serif gigante + retrato
+// Hero.jsx — Sección hero cinemática (estilo galería de arte)
 // =========================================================
-import React from "react";                                  // Núcleo React
-import { useTranslation } from "react-i18next";            // Traducciones
-import { ArrowRight } from "lucide-react";                 // Icono flecha del CTA
+import React from "react";
+import { useTranslation } from "react-i18next";
+import { ArrowRight } from "lucide-react";
 
 export default function Hero() {
-  const { t } = useTranslation();                          // Hook de traducción
+  const { t } = useTranslation();
 
   return (
     <section
       id="home"
       data-testid="hero-section"
-      className="relative bg-[var(--ink)] text-[var(--cream)] pt-[120px] pb-16 lg:pb-24 overflow-hidden"
+      className="relative bg-[var(--ink)] text-[var(--cream)] min-h-screen overflow-hidden flex items-center"
     >
-      <div className="max-w-[1600px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        {/* === Columna izquierda: kicker + título serif + subtítulo + CTA === */}
-        <div className="lg:col-span-6 relative animate-fade-up">
-          {/* Kicker pequeño con línea horizontal */}
-          <div
-            data-testid="hero-kicker"
-            className="text-[11px] tracking-[0.42em] text-[var(--cream)] mb-12 line-cream"
-          >
+      {/* === Imagen full-bleed con desvanecido === */}
+      <div className="absolute inset-0">
+        <img
+          src="/works/marti-hero.jpg"
+          alt="Martí Riba"
+          data-testid="hero-portrait"
+          className="w-full h-full object-cover object-center opacity-90"
+        />
+        {/* Capa de degradado para legibilidad de la tipografía */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[var(--ink)] via-[var(--ink)]/70 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[var(--ink)] via-transparent to-[var(--ink)]/40" />
+      </div>
+
+      {/* === Contenido === */}
+      <div className="relative z-10 max-w-[1600px] mx-auto px-6 lg:px-12 w-full pt-32 pb-24 grid grid-cols-12 gap-6 items-end">
+        {/* Paginador 01/05 vertical */}
+        <div className="hidden md:flex col-span-1 flex-col items-start gap-3 text-[11px] tracking-[0.32em] text-[var(--cream)]/70">
+          <span className="text-[var(--gold)]">{t("hero.page")}</span>
+          <span className="h-14 w-px bg-[var(--gold)]/60" />
+          <span>{t("hero.total")}</span>
+        </div>
+
+        {/* Texto principal */}
+        <div className="col-span-12 md:col-span-11 lg:col-span-9">
+          <div data-testid="hero-kicker" className="text-[11px] tracking-[0.42em] text-[var(--gold)] mb-8 line-gold">
             {t("hero.kicker")}
           </div>
 
-          {/* Paginador 01/05 en columna izquierda */}
-          <div className="absolute -left-2 top-32 hidden sm:flex flex-col items-start text-[12px] tracking-[0.32em] text-[var(--cream)]">
-            <span>{t("hero.page")}</span>
-            <span className="h-12 w-px bg-[var(--cream)] my-3" />
-            <span>{t("hero.total")}</span>
-          </div>
-
-          {/* Título serif con itálica decorativa */}
           <h1
             data-testid="hero-title"
-            className="font-serif-ed text-[64px] sm:text-[88px] lg:text-[112px] leading-[0.95] tracking-[-0.02em] text-[var(--cream)] pl-0 sm:pl-16"
+            className="font-serif-ed font-medium leading-[0.92] tracking-[-0.025em] text-[var(--cream)] text-[64px] sm:text-[100px] lg:text-[148px]"
           >
-            <span className="block">{t("hero.titleA")}</span>
-            <span className="block italic">{t("hero.titleB")}</span>
+            <span className="hero-title-mask block"><span>{t("hero.titleA")}</span></span>
+            <span className="hero-title-mask delay-1 block italic text-[var(--cream)]">
+              <span>{t("hero.titleB")}</span>
+            </span>
           </h1>
 
-          {/* Subtítulo */}
-          <p
-            data-testid="hero-subtitle"
-            className="mt-10 max-w-[440px] text-[15px] leading-[1.7] text-[#cbbf9c] pl-0 sm:pl-16"
-          >
-            {t("hero.subtitle")}
-          </p>
-
-          {/* CTA principal — botón negro con flecha */}
-          <a
-            data-testid="hero-cta"
-            href="#works"
-            className="btn-ink mt-12 ml-0 sm:ml-16 inline-flex"
-          >
-            <span>{t("hero.cta")}</span>
-            <ArrowRight className="w-4 h-4" />
-          </a>
-        </div>
-
-        {/* === Columna derecha: retrato editorial del artista === */}
-        <div className="lg:col-span-6 relative animate-fade-up delay-200">
-          <div className="relative w-full aspect-[16/9] lg:aspect-[4/5]">
-            <img
-              src="/works/marti-hero.jpg"
-              alt="Martí Riba ilustrador retratado en blanco y negro"
-              className="w-full h-full object-cover object-center hero-portrait"
-              data-testid="hero-portrait"
-            />
-            {/* Firma decorativa del artista */}
-            <div className="absolute right-2 bottom-4 font-serif-ed italic text-[18px] text-[var(--cream)]/80 select-none">
-              Martí Riba.
-            </div>
+          <div className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-10 items-end max-w-[1000px]">
+            <p data-testid="hero-subtitle" className="text-[16px] leading-[1.7] text-[var(--cream)]/80 max-w-[440px]">
+              {t("hero.subtitle")}
+            </p>
+            <a data-testid="hero-cta" href="#works" className="btn-ink w-fit lg:justify-self-end">
+              <span>{t("hero.cta")}</span>
+              <ArrowRight className="w-4 h-4" />
+            </a>
           </div>
         </div>
       </div>
+
+      {/* Firma decorativa */}
+      <div className="absolute right-8 lg:right-16 bottom-32 lg:bottom-40 z-10 font-serif-ed italic text-[28px] lg:text-[40px] text-[var(--cream)]/30 select-none rotate-[-6deg]">
+        Martí Riba.
+      </div>
+
+      {/* Indicador de scroll */}
+      <div className="scroll-cue" aria-hidden="true">SCROLL</div>
     </section>
   );
 }

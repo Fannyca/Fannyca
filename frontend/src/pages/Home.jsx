@@ -1,11 +1,12 @@
 // =========================================================
-// Home.jsx — Página principal compuesta por todas las secciones
+// Home.jsx — Página principal (composición galería de arte)
 // =========================================================
 import React, { useEffect, useState } from "react";
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
+import Marquee from "../components/Marquee";
 import About from "../components/About";
-import Story from "../components/Story";                 // Sección "Conoce mi historia"
+import Story from "../components/Story";
 import Pillars from "../components/Pillars";
 import Clients from "../components/Clients";
 import Quote from "../components/Quote";
@@ -13,11 +14,11 @@ import Gallery from "../components/Gallery";
 import Process from "../components/Process";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
-import FloatingChat from "../components/FloatingChat";   // Botones flotantes WhatsApp + Telegram
+import FloatingChat from "../components/FloatingChat";
+import CustomCursor from "../components/CustomCursor";
 import { api } from "../lib/api";
 
 export default function Home() {
-  // Estado con la lista de obras (cargada desde /api/artworks)
   const [artworks, setArtworks] = useState([]);
 
   useEffect(() => {
@@ -34,17 +35,20 @@ export default function Home() {
   }, []);
 
   return (
-    <div data-testid="home-page">
+    <div data-testid="home-page" className="film-grain vignette">
+      <CustomCursor />
       <Navbar />
       <Hero />            {/* 1. INICIO */}
+      <Marquee />         {/* Cinta tipográfica decorativa */}
       <About />           {/* 2. SOBRE MÍ — intro */}
-      <Story />           {/* 3. Conoce mi historia (bio del artista) */}
-      <Gallery artworks={artworks} />  {/* 4. TRABAJOS */}
+      <Story />           {/* 3. Conoce mi historia */}
+      <Gallery artworks={artworks} />  {/* 4. TRABAJOS — con lightbox */}
+      <Marquee />         {/* Segundo paso de la cinta */}
       <Process />         {/* 5. PROCESO */}
-      <Pillars />         {/* 6. ESTILO (cuatro pilares) */}
-      <Quote />           {/* 7. Cita destacada (break visual) */}
-      <Clients />         {/* 8. Han confiado en mi trabajo (prueba social) */}
-      <Contact />         {/* 9. CONTACTO */}
+      <Pillars />         {/* 6. ESTILO */}
+      <Quote />           {/* Cita destacada */}
+      <Clients />         {/* Han confiado en mi trabajo */}
+      <Contact />         {/* 7. CONTACTO */}
       <Footer />
       <FloatingChat />
     </div>
