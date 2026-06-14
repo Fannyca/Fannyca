@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "home": "INICIO",
+    "about": "SOBRE MÍ",
+    "works": "TRABAJOS",
+    "process": "PROCESO",
+    "style": "ESTILO",
+    "contact": "CONTACTO",
+    "cta": "HABLEMOS"
+  },
+  "hero": {
+    "kicker": "ILUSTRADOR",
+    "titleA": "Ideas que",
+    "titleB": "cobran alma.",
+    "subtitle": "Ilustraciones que cuentan historias, transmiten emociones y dejan huella.",
+    "cta": "VER TRABAJOS",
+    "page": "01",
+    "total": "05"
+  },
+  "about": {
+    "kicker": "SOBRE MÍ",
+    "titleA": "Ilustrar es transformar",
+    "titleB": "lo invisible en algo",
+    "titleC": "inolvidable.",
+    "body": "Combino técnica, sensibilidad y propósito para crear ilustraciones que comunican más allá de las palabras.",
+    "cta": "CONOCE MI HISTORIA"
+  },
+  "pillars": {
+    "p1Title": "ILUSTRACIÓN EDITORIAL",
+    "p1Body": "Libros, revistas y publicaciones que conectan.",
+    "p2Title": "BRANDING VISUAL",
+    "p2Body": "Ilustraciones que construyen marcas memorables.",
+    "p3Title": "CARÁCTER Y ESTILO",
+    "p3Body": "Obras únicas con identidad propia y atemporal.",
+    "p4Title": "EXPLORACIÓN CONSTANTE",
+    "p4Body": "Nuevas técnicas, nuevos mundos, nuevas historias."
+  },
+  "clients": {
+    "kicker": "HAN CONFIADO EN MI TRABAJO"
+  },
+  "quote": {
+    "text": "No se trata de dibujar. Se trata de hacer que algo se quede en la memoria.",
+    "author": "— Martí Riba"
+  },
+  "works": {
+    "kicker": "TRABAJOS",
+    "title": "Galería de obras",
+    "subtitle": "Una selección de retratos editoriales, exploraciones personales y proyectos para marcas."
+  },
+  "process": {
+    "kicker": "PROCESO",
+    "title": "Del trazo al alma.",
+    "steps": [
+      { "n": "01", "t": "Conversación", "d": "Escucho la historia, el público y el mensaje que se quiere transmitir." },
+      { "n": "02", "t": "Boceto", "d": "Exploro composición, ritmo y simbología antes del trazo definitivo." },
+      { "n": "03", "t": "Tinta y luz", "d": "Trabajo el dibujo en capas para conseguir profundidad y emoción." },
+      { "n": "04", "t": "Entrega", "d": "Reviso, refino y entrego en los formatos que tu proyecto necesita." }
+    ]
+  },
+  "contact": {
+    "kicker": "HABLEMOS",
+    "title": "Cuéntame tu proyecto.",
+    "subtitle": "Respondo en 24-48h. Para encargos editoriales, branding o piezas únicas.",
+    "name": "Nombre",
+    "email": "Email",
+    "subject": "Asunto",
+    "message": "Cuéntame tu proyecto…",
+    "send": "ENVIAR MENSAJE",
+    "success": "Mensaje enviado. Gracias.",
+    "error": "No se ha podido enviar. Inténtalo de nuevo."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "studio": "Estudio Martí Riba · Barcelona"
+  },
+  "admin": {
+    "login": "Acceder",
+    "loginTitle": "Panel de administración",
+    "email": "Email",
+    "password": "Contraseña",
+    "dashboard": "Panel",
+    "logout": "Salir",
+    "newArtwork": "Nueva obra",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "messages": "Mensajes",
+    "artworks": "Obras"
+  }
+}

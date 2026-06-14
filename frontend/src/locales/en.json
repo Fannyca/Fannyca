@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "home": "HOME",
+    "about": "ABOUT",
+    "works": "WORKS",
+    "process": "PROCESS",
+    "style": "STYLE",
+    "contact": "CONTACT",
+    "cta": "LET'S TALK"
+  },
+  "hero": {
+    "kicker": "ILLUSTRATOR",
+    "titleA": "Ideas that",
+    "titleB": "find a soul.",
+    "subtitle": "Illustrations that tell stories, carry emotions and leave a mark.",
+    "cta": "SEE WORKS",
+    "page": "01",
+    "total": "05"
+  },
+  "about": {
+    "kicker": "ABOUT ME",
+    "titleA": "Illustrating is turning",
+    "titleB": "the invisible into",
+    "titleC": "the unforgettable.",
+    "body": "I combine craft, sensitivity and purpose to create illustrations that speak beyond words.",
+    "cta": "DISCOVER MY STORY"
+  },
+  "pillars": {
+    "p1Title": "EDITORIAL ILLUSTRATION",
+    "p1Body": "Books, magazines and publications that connect.",
+    "p2Title": "VISUAL BRANDING",
+    "p2Body": "Illustrations that build memorable brands.",
+    "p3Title": "CHARACTER & STYLE",
+    "p3Body": "Unique works with a timeless identity.",
+    "p4Title": "CONSTANT EXPLORATION",
+    "p4Body": "New techniques, new worlds, new stories."
+  },
+  "clients": {
+    "kicker": "THEY HAVE TRUSTED MY WORK"
+  },
+  "quote": {
+    "text": "It's not about drawing. It's about making something stay in your memory.",
+    "author": "— Martí Riba"
+  },
+  "works": {
+    "kicker": "WORKS",
+    "title": "Gallery of works",
+    "subtitle": "A selection of editorial portraits, personal explorations and brand projects."
+  },
+  "process": {
+    "kicker": "PROCESS",
+    "title": "From line to soul.",
+    "steps": [
+      { "n": "01", "t": "Conversation", "d": "I listen to the story, the audience and the message you want to convey." },
+      { "n": "02", "t": "Sketch", "d": "I explore composition, rhythm and symbolism before the final stroke." },
+      { "n": "03", "t": "Ink & light", "d": "I work in layers to reach depth and emotion." },
+      { "n": "04", "t": "Delivery", "d": "I review, refine and deliver in the formats your project needs." }
+    ]
+  },
+  "contact": {
+    "kicker": "LET'S TALK",
+    "title": "Tell me about your project.",
+    "subtitle": "I reply within 24-48h. Editorial, branding or one-of-a-kind pieces.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Tell me about your project…",
+    "send": "SEND MESSAGE",
+    "success": "Message sent. Thank you.",
+    "error": "Could not send. Please try again."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "studio": "Studio Martí Riba · Barcelona"
+  },
+  "admin": {
+    "login": "Sign in",
+    "loginTitle": "Admin panel",
+    "email": "Email",
+    "password": "Password",
+    "dashboard": "Dashboard",
+    "logout": "Sign out",
+    "newArtwork": "New artwork",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "messages": "Messages",
+    "artworks": "Artworks"
+  }
+}
