@@ -36,15 +36,15 @@ export default function Home() {
   return (
     <div data-testid="home-page">
       <Navbar />
-      <Hero />
-      <About />
-      <Story />
-      <Pillars />
-      <Quote />
-      <Gallery artworks={artworks} />
-      <Process />
-      <Clients />
-      <Contact />
+      <Hero />            {/* 1. INICIO */}
+      <About />           {/* 2. SOBRE MÍ — intro */}
+      <Story />           {/* 3. Conoce mi historia (bio del artista) */}
+      <Gallery artworks={artworks} />  {/* 4. TRABAJOS */}
+      <Process />         {/* 5. PROCESO */}
+      <Pillars />         {/* 6. ESTILO (cuatro pilares) */}
+      <Quote />           {/* 7. Cita destacada (break visual) */}
+      <Clients />         {/* 8. Han confiado en mi trabajo (prueba social) */}
+      <Contact />         {/* 9. CONTACTO */}
       <Footer />
       <FloatingChat />
     </div>
