@@ -60,10 +60,6 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Firma decorativa */}
-      <div className="absolute right-8 lg:right-12 bottom-16 z-10 font-serif-ed italic text-[24px] lg:text-[36px] text-[var(--cream)]/40 select-none rotate-[-6deg]">
-        Martí Riba.
-      </div>
     </section>
   );
 }
