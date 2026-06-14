@@ -6,12 +6,35 @@ import { useTranslation } from "react-i18next";            // Hook para traducci
 import { Link, useNavigate } from "react-router-dom";      // Navegación SPA
 import { Menu, X } from "lucide-react";                    // Iconos del menú móvil
 
-// Lista de idiomas soportados con su emoji-bandera correspondiente.
+// Lista de idiomas soportados con su bandera.
+// Para ES y EN usamos imágenes de flagcdn. Para CA (Catalunya), un componente SVG inline.
+const Senyera = () => (
+  <svg viewBox="0 0 9 6" preserveAspectRatio="xMidYMid slice" className="w-full h-full">
+    <rect width="9" height="6" fill="#FCDD09" />
+    <rect y="0.75" width="9" height="0.75" fill="#DA121A" />
+    <rect y="2.25" width="9" height="0.75" fill="#DA121A" />
+    <rect y="3.75" width="9" height="0.75" fill="#DA121A" />
+    <rect y="5.25" width="9" height="0.75" fill="#DA121A" />
+  </svg>
+);
 const LANGS = [
-  { code: "es", flag: "🇪🇸", short: "ES" },
-  { code: "en", flag: "🇬🇧", short: "EN" },
-  { code: "ca", flag: "🏴", short: "CA" },                // Bandera catalana (representación neutra)
+  { code: "es", short: "ES", flag: "https://flagcdn.com/w80/es.png" },
+  { code: "en", short: "EN", flag: "https://flagcdn.com/w80/gb.png" },
+  { code: "ca", short: "CA", flag: null, custom: <Senyera /> },     // null => render custom
 ];
+
+// Bandera circular elegante (acepta src URL o un nodo custom)
+const FlagCircle = ({ src, custom, active }) => (
+  <span
+    className={`inline-block w-8 h-8 rounded-full overflow-hidden border-2 transition-all duration-300 ${
+      active ? "border-[var(--gold)] shadow-[0_0_0_3px_rgba(201,169,97,0.18)]" : "border-[var(--border-ed)] grayscale-[35%] hover:grayscale-0 hover:border-[var(--cream)]"
+    }`}
+  >
+    {custom
+      ? custom
+      : <img src={src} alt="" className="w-full h-full object-cover" draggable="false" />}
+  </span>
+);
 
 export default function Navbar() {
   const { t, i18n } = useTranslation();                    // t() traduce; i18n cambia idioma
@@ -67,23 +90,24 @@ export default function Navbar() {
 
           {/* === Selector de idioma + CTA === */}
           <div className="hidden lg:flex items-center gap-3 pr-6">
-            <div className="flex items-center gap-1 mr-3" data-testid="lang-switcher">
-              {LANGS.map((lng) => (
-                <button
-                  key={lng.code}
-                  data-testid={`lang-${lng.code}`}
-                  onClick={() => changeLang(lng.code)}
-                  className={`flex items-center gap-1 text-[11px] tracking-[0.2em] px-2 py-1 transition-colors ${
-                    i18n.language?.startsWith(lng.code)
-                      ? "text-[var(--cream)] border-b border-[var(--gold)]"
-                      : "text-[#7a705a] hover:text-[var(--cream)]"
-                  }`}
-                  aria-label={`Switch language to ${lng.short}`}
-                >
-                  <span className="text-base leading-none">{lng.flag}</span>
-                  <span>{lng.short}</span>
-                </button>
-              ))}
+            <div className="flex items-center gap-2 mr-3" data-testid="lang-switcher">
+              {LANGS.map((lng) => {
+                const active = i18n.language?.startsWith(lng.code);
+                return (
+                  <button
+                    key={lng.code}
+                    data-testid={`lang-${lng.code}`}
+                    onClick={() => changeLang(lng.code)}
+                    className="flex items-center gap-2 px-1 py-1 group"
+                    aria-label={`Switch language to ${lng.short}`}
+                  >
+                    <FlagCircle src={lng.flag} custom={lng.custom} active={active} />
+                    <span className={`text-[11px] tracking-[0.22em] transition-colors ${active ? "text-[var(--cream)]" : "text-[#7a705a] group-hover:text-[var(--cream)]"}`}>
+                      {lng.short}
+                    </span>
+                  </button>
+                );
+              })}
             </div>
             <a
               data-testid="cta-hablemos"
@@ -121,19 +145,20 @@ export default function Navbar() {
                 </a>
               ))}
               <div className="flex items-center gap-3 pt-4 border-t border-[var(--border-ed)]">
-                {LANGS.map((lng) => (
-                  <button
-                    key={lng.code}
-                    data-testid={`m-lang-${lng.code}`}
-                    onClick={() => changeLang(lng.code)}
-                    className={`flex items-center gap-1 text-[12px] tracking-[0.2em] px-2 py-1 ${
-                      i18n.language?.startsWith(lng.code) ? "text-[var(--cream)] border-b border-[var(--gold)]" : "text-[#7a705a]"
-                    }`}
-                  >
-                    <span className="text-base leading-none">{lng.flag}</span>
-                    <span>{lng.short}</span>
-                  </button>
-                ))}
+                {LANGS.map((lng) => {
+                  const active = i18n.language?.startsWith(lng.code);
+                  return (
+                    <button
+                      key={lng.code}
+                      data-testid={`m-lang-${lng.code}`}
+                      onClick={() => changeLang(lng.code)}
+                      className="flex items-center gap-2 px-1 py-1"
+                    >
+                      <FlagCircle src={lng.flag} custom={lng.custom} active={active} />
+                      <span className={`text-[12px] tracking-[0.22em] ${active ? "text-[var(--cream)]" : "text-[#7a705a]"}`}>{lng.short}</span>
+                    </button>
+                  );
+                })}
               </div>
               <a
                 href="/#contact"

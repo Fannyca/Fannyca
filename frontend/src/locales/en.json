@@ -80,9 +80,9 @@
     "title": "Tell me about your project.",
     "subtitle": "I reply within 24-48h. Editorial, branding or one-of-a-kind pieces.",
     "infoTitle": "Studio Martí Riba",
-    "infoLocation": "Barcelona · Spain",
+    "infoLocation": "Querétaro, Mexico · Originally from Barcelona",
     "infoEmail": "hola@martiriba.com",
-    "infoHours": "Mon – Fri · 10:00–19:00 CET",
+    "infoHours": "Mon – Fri · 10:00–19:00 CST (Mexico)",
     "name": "Full name",
     "email": "Email",
     "phone": "Phone (optional)",
@@ -101,7 +101,7 @@
   },
   "footer": {
     "rights": "All rights reserved.",
-    "studio": "Studio Martí Riba · Barcelona",
+    "studio": "Studio Martí Riba · Querétaro, Mexico",
     "privacy": "Privacy",
     "cookies": "Cookies",
     "legal": "Legal notice"
