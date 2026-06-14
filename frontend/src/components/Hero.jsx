@@ -62,11 +62,11 @@ export default function Hero() {
 
         {/* === Columna derecha: retrato editorial del artista === */}
         <div className="lg:col-span-6 relative animate-fade-up delay-200">
-          <div className="relative aspect-[5/6] w-full">
+          <div className="relative w-full aspect-[16/9] lg:aspect-[4/5]">
             <img
-              src="/works/img-000.jpg"
+              src="/works/marti-hero.jpg"
               alt="Martí Riba ilustrador retratado en blanco y negro"
-              className="w-full h-full object-cover hero-portrait"
+              className="w-full h-full object-cover object-center hero-portrait"
               data-testid="hero-portrait"
             />
             {/* Firma decorativa del artista */}
