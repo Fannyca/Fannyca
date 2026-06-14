@@ -1,0 +1,89 @@
+{
+  "theme": "light",
+  "archetype": "5 (Luxury / Editorial)",
+  "colors": {
+    "background": "#FDFCF0",
+    "foreground": "#0A0A0A",
+    "primary": "#0A0A0A",
+    "primary_foreground": "#FDFCF0",
+    "accent": "#D4AF37",
+    "accent_foreground": "#0A0A0A",
+    "muted": "#F0EBE1",
+    "border": "#E5DCC5"
+  },
+  "typography": {
+    "headings": "Playfair Display, serif",
+    "body": "Inter, sans-serif",
+    "logo": "Playfair Display, serif"
+  },
+  "layout": {
+    "spacing": "Generous spacing, scale up to p-16 and p-24 for sections. Use bento or irregular grid for the illustration gallery.",
+    "radius": "rounded-none (sharp, editorial corners)",
+    "nav": "Top fixed header. Logo 'MARTÍ RIBA' in a solid black box top-left. Horizontal nav links in the center. Flag selector (ES/EN/CAT) and Gold-bordered 'HABLEMOS' CTA button on the right."
+  },
+  "sections": [
+    {
+      "name": "Header",
+      "description": "Black box logo left, centered nav (INICIO, SOBRE MÍ, TRABAJOS, PROCESO, ESTILO, CONTACTO), language flags and gold-bordered CTA right."
+    },
+    {
+      "name": "Hero",
+      "description": "Cream background (#FDFCF0). Giant serif title 'Ideas que cobran alma.'. Black and white portrait of the illustrator. Paginator '01/05' left-aligned. Black 'VER TRABAJOS' button."
+    },
+    {
+      "name": "Sobre Mí",
+      "description": "Solid black background. 5 vertical illustrations gallery and artist bio."
+    },
+    {
+      "name": "Pilares (Proceso y Estilo)",
+      "description": "Four pillars: ILUSTRACIÓN EDITORIAL, BRANDING VISUAL, CARÁCTER Y ESTILO, EXPLORACIÓN CONSTANTE with gold icons."
+    },
+    {
+      "name": "Clientes",
+      "description": "Cream background. Text logos: RBA, Penguin Random House, Planeta, Círculo de Lectores, ESIC, Santillana, Anaya."
+    },
+    {
+      "name": "Cita",
+      "description": "Quote: 'No se trata de dibujar. Se trata de hacer que algo se quede en la memoria. — Martí Riba' over full-width B&W image of the artist working."
+    },
+    {
+      "name": "Galería",
+      "description": "Grid of artworks containing the 6 requested items: Quentin Tarantino, Woody Allen, Greta Garbo, Nicole Kidman, Morgan Freeman, Peter Jackson."
+    },
+    {
+      "name": "Contacto",
+      "description": "Functional contact form."
+    },
+    {
+      "name": "Admin Panel",
+      "description": "Protected admin dashboard to manage (CRUD) gallery artworks."
+    }
+  ],
+  "components_to_use": [
+    "lucide-react",
+    "framer-motion",
+    "react-i18next",
+    "shadcn/ui (form, button, input, textarea, table, dialog for admin)"
+  ],
+  "image_urls": {
+    "hero_illustrator": "https://images.unsplash.com/photo-1641901960200-1e878f0cbf63?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxpbGx1c3RyYXRvciUyMHBvcnRyYWl0JTIwYmxhY2slMjBhbmQlMjB3aGl0ZXxlbnwwfHx8fDE3ODE0MDU0Mzd8MA&ixlib=rb-4.1.0&q=85",
+    "artist_working": "https://images.unsplash.com/photo-1765029582791-7daa2b796431?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHxhcnRpc3QlMjBkcmF3aW5nJTIwc3R1ZGlvJTIwYmxhY2slMjBhbmQlMjB3aGl0ZXxlbnwwfHx8fDE3ODE0MDU0Mzh8MA&ixlib=rb-4.1.0&q=85",
+    "gallery_tarantino": "https://images.unsplash.com/photo-1635260191916-511fa73aa2dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwyfHxnZW9tZXRyaWMlMjBjYXJpY2F0dXJlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzgxNDA1NDM4fDA&ixlib=rb-4.1.0&q=85",
+    "gallery_woody_allen": "https://images.unsplash.com/photo-1569309338532-a0c01062acc8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxnZW9tZXRyaWMlMjBjYXJpY2F0dXJlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzgxNDA1NDM4fDA&ixlib=rb-4.1.0&q=85",
+    "gallery_greta_garbo": "https://images.unsplash.com/photo-1653590590390-771cf729ec44?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHw0fHxnZW9tZXRyaWMlMjBjYXJpY2F0dXJlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzgxNDA1NDM4fDA&ixlib=rb-4.1.0&q=85",
+    "gallery_nicole_kidman": "https://images.unsplash.com/photo-1697551468537-8882f0c03a90?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwyfHxpbGx1c3RyYXRvciUyMHBvcnRyYWl0JTIwYmxhY2slMjBhbmQlMjB3aGl0ZXxlbnwwfHx8fDE3ODE0MDU0Mzd8MA&ixlib=rb-4.1.0&q=85",
+    "gallery_morgan_freeman": "https://images.unsplash.com/photo-1637761566180-9dbde4fdab77?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxhcnRpc3QlMjBkcmF3aW5nJTIwc3R1ZGlvJTIwYmxhY2slMjBhbmQlMjB3aGl0ZXxlbnwwfHx8fDE3ODE0MDU0Mzh8MA&ixlib=rb-4.1.0&q=85",
+    "gallery_peter_jackson": "https://images.unsplash.com/photo-1737908820898-b505109a3b6a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwzfHxnZW9tZXRyaWMlMjBjYXJpY2F0dXJlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzgxNDA1NDM4fDA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Install and use 'react-i18next' or similar for multi-language (ES, EN, CAT) with flag icons visible in the header.",
+    "Implement the UI directly using Tailwind CSS and React components (.jsx/.js files).",
+    "Override default Shadcn components if necessary to ensure 0px border-radius ('rounded-none') and high-contrast lines for the editorial look.",
+    "The typography must feature a large, elegant serif font like 'Playfair Display' for the headings and logo, combined with 'Inter' for body copy.",
+    "Ensure the hero layout precisely replicates the user's structure: title on cream, black 'VER TRABAJOS' button, photo right, 01/05 paginator left.",
+    "Gallery must initially seed the 6 requested items (Tarantino, Allen, Garbo, Kidman, Freeman, Jackson). Use the specific provided image URLs.",
+    "The admin panel (accessible via /admin) must feature a working CRUD for artworks in the gallery.",
+    "Include the specified quote overlaid on a full width photo of the artist.",
+    "Mandatory: Include 'data-testid' on all buttons, forms, and interactive navigation elements."
+  ]
+}
