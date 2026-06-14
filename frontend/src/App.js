@@ -1,15 +1,17 @@
 // =========================================================
-// App.js — Punto de entrada del frontend (router + i18n + auth)
+// App.js — Punto de entrada del frontend (router + i18n + auth + cookies)
 // =========================================================
 import React from "react";
 import "./App.css";
-import "./i18n";                                            // Inicializa traducciones (efecto secundario)
+import "./i18n";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { Toaster } from "sonner";                          // Toaster global para notificaciones
-import { AuthProvider } from "./context/AuthContext";      // Proveedor de autenticación
+import { Toaster } from "sonner";
+import { AuthProvider } from "./context/AuthContext";
 import Home from "./pages/Home";
 import AdminLogin from "./pages/AdminLogin";
 import AdminDashboard from "./pages/AdminDashboard";
+import LegalPage from "./pages/LegalPage";
+import CookieBanner from "./components/CookieBanner";
 
 export default function App() {
   return (
@@ -20,7 +22,13 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/admin/login" element={<AdminLogin />} />
             <Route path="/admin" element={<AdminDashboard />} />
+            {/* Páginas legales (RGPD / LSSI-CE) */}
+            <Route path="/privacidad" element={<LegalPage rootKey="privacyPolicy" />} />
+            <Route path="/cookies"    element={<LegalPage rootKey="cookiesPolicy" />} />
+            <Route path="/aviso-legal" element={<LegalPage rootKey="legalNotice" />} />
           </Routes>
+          {/* Banner de cookies global — aparece sobre cualquier ruta */}
+          <CookieBanner />
         </BrowserRouter>
         <Toaster position="bottom-right" theme="dark" richColors />
       </AuthProvider>

@@ -22,6 +22,7 @@ export default function Contact() {
   const [loading, setLoading] = useState(false);           // Estado de envío
   const [sent, setSent] = useState(false);                 // Pantalla de éxito
   const [errors, setErrors] = useState({});                // Errores por campo
+  const [consent, setConsent] = useState(false);           // Checkbox política de privacidad
 
   // Cambia un campo del formulario
   const onChange = (e) => {
@@ -36,6 +37,7 @@ export default function Contact() {
     if (!form.name.trim()) er.name = true;
     if (!/^\S+@\S+\.\S+$/.test(form.email)) er.email = true;
     if (form.message.trim().length < 10) er.message = true;
+    if (!consent) er.consent = true;                       // RGPD: requiere consentimiento explícito
     setErrors(er);
     return Object.keys(er).length === 0;
   };
@@ -50,6 +52,7 @@ export default function Contact() {
       setSent(true);                                       // Mostramos pantalla de éxito
       toast.success(t("contact.success"));
       setForm(EMPTY);
+      setConsent(false);                                   // Reset consentimiento
     } catch (err) {
       toast.error(formatApiErrorDetail(err.response?.data?.detail) || t("contact.error"));
     } finally {
@@ -265,28 +268,49 @@ export default function Contact() {
               </div>
 
               {/* Submit */}
-              <div className="md:col-span-2 flex items-center justify-between mt-2">
-                <p className="text-[11px] text-[#7a705a] max-w-[260px]">
-                  * Campos obligatorios. Nunca compartiré tus datos.
-                </p>
-                <button
-                  type="submit"
-                  disabled={loading}
-                  data-testid="contact-submit"
-                  className="btn-ink disabled:opacity-60"
-                >
-                  {loading ? (
-                    <>
-                      <Loader2 className="w-4 h-4 animate-spin" />
-                      <span>{t("contact.sending")}</span>
-                    </>
-                  ) : (
-                    <>
-                      <span>{t("contact.send")}</span>
-                      <ArrowRight className="w-4 h-4" />
-                    </>
-                  )}
-                </button>
+              <div className="md:col-span-2 mt-2 space-y-4">
+                {/* Consentimiento RGPD obligatorio */}
+                <label className={`flex items-start gap-3 cursor-pointer ${errors.consent ? "text-red-400" : "text-[#cbbf9c]"}`}>
+                  <input
+                    type="checkbox"
+                    checked={consent}
+                    onChange={(e) => { setConsent(e.target.checked); if (errors.consent) setErrors((er)=>({...er,consent:null})); }}
+                    data-testid="contact-consent"
+                    className="mt-1 w-4 h-4 accent-[var(--gold)]"
+                    required
+                  />
+                  <span className="text-[12px] leading-[1.6]">
+                    He leído y acepto la{" "}
+                    <a href="/privacidad" target="_blank" rel="noopener" className="underline underline-offset-[3px] text-[var(--gold)] hover:text-[var(--cream)]">
+                      política de privacidad
+                    </a>{" "}
+                    y el tratamiento de mis datos para responder a esta consulta. <span className="text-red-400">*</span>
+                  </span>
+                </label>
+
+                <div className="flex items-center justify-between">
+                  <p className="text-[11px] text-[#7a705a] max-w-[260px]">
+                    * Campos obligatorios. Nunca compartiré tus datos.
+                  </p>
+                  <button
+                    type="submit"
+                    disabled={loading}
+                    data-testid="contact-submit"
+                    className="btn-ink disabled:opacity-60"
+                  >
+                    {loading ? (
+                      <>
+                        <Loader2 className="w-4 h-4 animate-spin" />
+                        <span>{t("contact.sending")}</span>
+                      </>
+                    ) : (
+                      <>
+                        <span>{t("contact.send")}</span>
+                        <ArrowRight className="w-4 h-4" />
+                      </>
+                    )}
+                  </button>
+                </div>
               </div>
             </form>
           )}

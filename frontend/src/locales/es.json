@@ -101,7 +101,70 @@
   },
   "footer": {
     "rights": "Todos los derechos reservados.",
-    "studio": "Estudio Martí Riba · Barcelona"
+    "studio": "Estudio Martí Riba · Barcelona",
+    "privacy": "Privacidad",
+    "cookies": "Cookies",
+    "legal": "Aviso legal"
+  },
+  "legal": {
+    "back": "Volver al inicio",
+    "updated": "Última actualización"
+  },
+  "cookies": {
+    "title": "Esta web usa cookies",
+    "message": "Usamos cookies esenciales para que la web funcione y, con tu permiso, cookies de análisis para entender cómo se usa. No usamos cookies publicitarias por defecto.",
+    "policyLink": "Política de cookies",
+    "privacyLink": "Política de privacidad",
+    "accept": "Aceptar todas",
+    "reject": "Rechazar",
+    "configure": "Configurar",
+    "detailsTitle": "Configuración de cookies",
+    "essentialTitle": "Esenciales",
+    "essentialDesc": "Necesarias para el funcionamiento del sitio (sesión, idioma, formularios). Siempre activas.",
+    "analyticsTitle": "Analíticas",
+    "analyticsDesc": "Nos permiten conocer cómo interactúan los visitantes con la web de forma anónima.",
+    "marketingTitle": "Marketing",
+    "marketingDesc": "Personalización y medición de campañas. No las usamos actualmente.",
+    "save": "Guardar preferencias",
+    "back": "Atrás"
+  },
+  "privacyPolicy": {
+    "title": "Política de privacidad",
+    "updated": "14 de junio de 2026",
+    "intro": "En cumplimiento del Reglamento (UE) 2016/679 (RGPD) y de la LOPDGDD 3/2018, te informamos del tratamiento que realizamos de los datos personales que nos facilitas a través de este sitio web.",
+    "sections": [
+      { "h": "1. Responsable del tratamiento", "p": "Estudio Martí Riba (Martí Riba)\nDomicilio: Barcelona, España\nEmail de contacto: hola@martiriba.com" },
+      { "h": "2. Datos que recogemos", "p": "Recogemos únicamente los datos que nos facilitas voluntariamente mediante el formulario de contacto: nombre, email, teléfono (opcional), tipo de proyecto, presupuesto orientativo, asunto y mensaje. No usamos formularios de registro de usuarios públicos." },
+      { "h": "3. Finalidad", "p": "Los datos se tratan exclusivamente para responder a tu consulta, valorar el proyecto y, en su caso, ejecutar el encargo. No realizamos perfilado ni decisiones automatizadas." },
+      { "h": "4. Base legal", "p": "Consentimiento del interesado (art. 6.1.a RGPD) al enviar el formulario, e interés legítimo en gestionar la comunicación profesional solicitada." },
+      { "h": "5. Conservación", "p": "Tus datos se conservarán mientras dure la relación comercial o, en su defecto, durante un máximo de 24 meses desde la última comunicación. Después, serán suprimidos." },
+      { "h": "6. Destinatarios", "p": "No cedemos tus datos a terceros salvo obligación legal. Los datos se almacenan en MongoDB sobre infraestructura cloud ubicada en la UE." },
+      { "h": "7. Derechos", "p": "Puedes ejercer en cualquier momento los derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a hola@martiriba.com. También tienes derecho a presentar una reclamación ante la AEPD (www.aepd.es)." },
+      { "h": "8. Seguridad", "p": "Adoptamos medidas técnicas y organizativas adecuadas para proteger tus datos frente a accesos no autorizados, alteración o pérdida (cifrado en tránsito, control de accesos, copias de seguridad)." }
+    ]
+  },
+  "cookiesPolicy": {
+    "title": "Política de cookies",
+    "updated": "14 de junio de 2026",
+    "intro": "Esta web utiliza cookies y tecnologías similares para mejorar la experiencia y entender cómo se usa el sitio. A continuación te explicamos qué cookies usamos y cómo gestionarlas.",
+    "sections": [
+      { "h": "1. ¿Qué son las cookies?", "p": "Las cookies son pequeños archivos de texto que un sitio web guarda en tu navegador para recordar información sobre ti (idioma, sesión, preferencias)." },
+      { "h": "2. Cookies que utilizamos", "p": "Esenciales: necesarias para el funcionamiento del sitio (sesión admin, preferencia de idioma, consentimiento de cookies). No se pueden desactivar.\n\nAnalíticas (opcionales): nos permiten conocer de forma anónima cómo interactúan los visitantes con la web. Solo se activan si las aceptas.\n\nMarketing (opcionales): actualmente no usamos cookies de marketing/publicidad." },
+      { "h": "3. ¿Cómo gestionarlas?", "p": "Puedes aceptar, rechazar o configurar las cookies desde el banner que aparece al entrar por primera vez. También puedes cambiar tu decisión en cualquier momento borrando los datos del navegador. Tu consentimiento se guarda en localStorage durante 12 meses." },
+      { "h": "4. Cookies de terceros", "p": "Esta web no integra por defecto servicios de terceros (Google Analytics, Facebook Pixel, etc.). Si se incorporan en el futuro, se reflejarán en esta política y requerirán tu consentimiento previo." }
+    ]
+  },
+  "legalNotice": {
+    "title": "Aviso legal",
+    "updated": "14 de junio de 2026",
+    "intro": "En cumplimiento del artículo 10 de la Ley 34/2002 de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), te facilitamos a continuación la información legal relativa a este sitio web.",
+    "sections": [
+      { "h": "1. Titular del sitio", "p": "Estudio Martí Riba (Martí Riba)\nDomicilio: Barcelona, España\nEmail: hola@martiriba.com" },
+      { "h": "2. Objeto", "p": "Este sitio web tiene como finalidad presentar el portafolio profesional del ilustrador Martí Riba y facilitar el contacto con posibles clientes." },
+      { "h": "3. Propiedad intelectual", "p": "Todas las ilustraciones, textos, imágenes y elementos gráficos de esta web son propiedad de Martí Riba o de sus respectivos autores, y están protegidos por la legislación sobre propiedad intelectual. Queda prohibida su reproducción total o parcial sin autorización expresa por escrito." },
+      { "h": "4. Responsabilidad", "p": "El titular no se hace responsable de los daños y perjuicios que pudieran derivarse del uso de la información contenida en esta web, ni de la indisponibilidad temporal de la misma por motivos técnicos." },
+      { "h": "5. Legislación aplicable y jurisdicción", "p": "La relación entre el usuario y el titular se regirá por la legislación española. Para cualquier controversia, las partes se someten a los Juzgados y Tribunales de Barcelona." }
+    ]
   },
   "admin": {
     "login": "Acceder",

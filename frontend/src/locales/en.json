@@ -101,7 +101,70 @@
   },
   "footer": {
     "rights": "All rights reserved.",
-    "studio": "Studio Martí Riba · Barcelona"
+    "studio": "Studio Martí Riba · Barcelona",
+    "privacy": "Privacy",
+    "cookies": "Cookies",
+    "legal": "Legal notice"
+  },
+  "legal": {
+    "back": "Back to home",
+    "updated": "Last updated"
+  },
+  "cookies": {
+    "title": "This site uses cookies",
+    "message": "We use essential cookies to make the site work and, with your permission, analytics cookies to understand how it is used. No advertising cookies by default.",
+    "policyLink": "Cookies policy",
+    "privacyLink": "Privacy policy",
+    "accept": "Accept all",
+    "reject": "Reject",
+    "configure": "Configure",
+    "detailsTitle": "Cookie settings",
+    "essentialTitle": "Essential",
+    "essentialDesc": "Required for the site to function (session, language, forms). Always on.",
+    "analyticsTitle": "Analytics",
+    "analyticsDesc": "Let us anonymously understand how visitors interact with the site.",
+    "marketingTitle": "Marketing",
+    "marketingDesc": "Personalisation and campaign measurement. Currently unused.",
+    "save": "Save preferences",
+    "back": "Back"
+  },
+  "privacyPolicy": {
+    "title": "Privacy policy",
+    "updated": "14 June 2026",
+    "intro": "In compliance with Regulation (EU) 2016/679 (GDPR) and Spanish LOPDGDD 3/2018, we inform you about the processing we carry out on the personal data you provide through this website.",
+    "sections": [
+      { "h": "1. Data controller", "p": "Studio Martí Riba (Martí Riba)\nAddress: Barcelona, Spain\nContact: hola@martiriba.com" },
+      { "h": "2. Data we collect", "p": "We only collect the data you voluntarily provide through the contact form: name, email, optional phone, project type, estimated budget, subject and message." },
+      { "h": "3. Purpose", "p": "Data is processed solely to reply to your enquiry, assess the project and, if applicable, deliver the commission. No profiling or automated decision-making." },
+      { "h": "4. Legal basis", "p": "Consent of the data subject (Art. 6.1.a GDPR) by submitting the form, and legitimate interest in handling the professional communication requested." },
+      { "h": "5. Retention", "p": "Your data is kept for the duration of the commercial relationship or, otherwise, for a maximum of 24 months from your last communication. It is then deleted." },
+      { "h": "6. Recipients", "p": "We do not share your data with third parties unless required by law. Data is stored in MongoDB on cloud infrastructure located within the EU." },
+      { "h": "7. Your rights", "p": "You may exercise the rights of access, rectification, erasure, objection, restriction and portability by writing to hola@martiriba.com. You may also lodge a complaint with the AEPD (www.aepd.es)." },
+      { "h": "8. Security", "p": "We adopt appropriate technical and organisational measures to protect your data against unauthorised access, alteration or loss (encryption in transit, access control, backups)." }
+    ]
+  },
+  "cookiesPolicy": {
+    "title": "Cookies policy",
+    "updated": "14 June 2026",
+    "intro": "This site uses cookies and similar technologies to improve your experience and understand site usage. Below we explain which cookies we use and how to manage them.",
+    "sections": [
+      { "h": "1. What are cookies?", "p": "Cookies are small text files that a website stores in your browser to remember information about you (language, session, preferences)." },
+      { "h": "2. Cookies we use", "p": "Essential: required for the site to function (admin session, language preference, cookie consent). Cannot be disabled.\n\nAnalytics (optional): help us understand anonymously how visitors interact with the site. Only enabled if you accept.\n\nMarketing (optional): currently we do not use marketing/advertising cookies." },
+      { "h": "3. How to manage them", "p": "You can accept, reject or configure cookies from the banner shown on first visit. You can change your decision at any time by clearing browser data. Your consent is stored in localStorage for 12 months." },
+      { "h": "4. Third-party cookies", "p": "By default this site does not embed third-party services (Google Analytics, Facebook Pixel, etc.). If integrated later, this policy will be updated and your prior consent will be requested." }
+    ]
+  },
+  "legalNotice": {
+    "title": "Legal notice",
+    "updated": "14 June 2026",
+    "intro": "In compliance with article 10 of Spanish Law 34/2002 on Information Society Services and Electronic Commerce (LSSI-CE), we provide below the legal information of this website.",
+    "sections": [
+      { "h": "1. Site owner", "p": "Studio Martí Riba (Martí Riba)\nAddress: Barcelona, Spain\nEmail: hola@martiriba.com" },
+      { "h": "2. Purpose", "p": "This site presents the professional portfolio of illustrator Martí Riba and facilitates contact with potential clients." },
+      { "h": "3. Intellectual property", "p": "All illustrations, texts, images and graphic elements on this site are property of Martí Riba or their respective authors and are protected under intellectual property law. Total or partial reproduction without prior written authorisation is forbidden." },
+      { "h": "4. Liability", "p": "The owner is not responsible for damages arising from the use of the information contained on this site, nor for temporary unavailability for technical reasons." },
+      { "h": "5. Applicable law and jurisdiction", "p": "The relationship between user and owner is governed by Spanish law. For any dispute, the parties submit to the Courts of Barcelona." }
+    ]
   },
   "admin": {
     "login": "Sign in",

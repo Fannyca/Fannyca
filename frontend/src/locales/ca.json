@@ -101,7 +101,70 @@
   },
   "footer": {
     "rights": "Tots els drets reservats.",
-    "studio": "Estudi Martí Riba · Barcelona"
+    "studio": "Estudi Martí Riba · Barcelona",
+    "privacy": "Privacitat",
+    "cookies": "Galetes",
+    "legal": "Avís legal"
+  },
+  "legal": {
+    "back": "Tornar a l'inici",
+    "updated": "Última actualització"
+  },
+  "cookies": {
+    "title": "Aquest web fa servir galetes",
+    "message": "Utilitzem galetes essencials per al funcionament del web i, amb el teu permís, galetes analítiques per entendre'n l'ús. No fem servir galetes publicitàries per defecte.",
+    "policyLink": "Política de galetes",
+    "privacyLink": "Política de privacitat",
+    "accept": "Acceptar totes",
+    "reject": "Rebutjar",
+    "configure": "Configurar",
+    "detailsTitle": "Configuració de galetes",
+    "essentialTitle": "Essencials",
+    "essentialDesc": "Necessàries per al funcionament del lloc (sessió, idioma, formularis). Sempre actives.",
+    "analyticsTitle": "Analítiques",
+    "analyticsDesc": "Ens permeten conèixer com interactuen els visitants amb el web de forma anònima.",
+    "marketingTitle": "Màrqueting",
+    "marketingDesc": "Personalització i mesurament de campanyes. Actualment no les fem servir.",
+    "save": "Desar preferències",
+    "back": "Enrere"
+  },
+  "privacyPolicy": {
+    "title": "Política de privacitat",
+    "updated": "14 de juny de 2026",
+    "intro": "En compliment del Reglament (UE) 2016/679 (RGPD) i de la LOPDGDD 3/2018, t'informem del tractament que fem de les dades personals que ens facilites a través d'aquest lloc web.",
+    "sections": [
+      { "h": "1. Responsable del tractament", "p": "Estudi Martí Riba (Martí Riba)\nDomicili: Barcelona, Catalunya\nEmail de contacte: hola@martiriba.com" },
+      { "h": "2. Dades que recollim", "p": "Recollim únicament les dades que ens facilites voluntàriament mitjançant el formulari de contacte: nom, email, telèfon (opcional), tipus de projecte, pressupost orientatiu, assumpte i missatge." },
+      { "h": "3. Finalitat", "p": "Les dades es tracten exclusivament per respondre la teva consulta, valorar el projecte i, si escau, executar l'encàrrec. No fem perfilatge ni decisions automatitzades." },
+      { "h": "4. Base legal", "p": "Consentiment de l'interessat (art. 6.1.a RGPD) en enviar el formulari, i interès legítim en gestionar la comunicació professional sol·licitada." },
+      { "h": "5. Conservació", "p": "Les teves dades es conservaran mentre duri la relació comercial o, en el seu defecte, durant un màxim de 24 mesos des de l'última comunicació. Després seran suprimides." },
+      { "h": "6. Destinataris", "p": "No cedim les teves dades a tercers excepte obligació legal. Les dades s'emmagatzemen a MongoDB sobre infraestructura cloud ubicada a la UE." },
+      { "h": "7. Drets", "p": "Pots exercir en qualsevol moment els drets d'accés, rectificació, supressió, oposició, limitació i portabilitat escrivint a hola@martiriba.com. També tens dret a presentar una reclamació davant l'AEPD (www.aepd.es)." },
+      { "h": "8. Seguretat", "p": "Adoptem mesures tècniques i organitzatives adequades per protegir les teves dades davant accessos no autoritzats, alteració o pèrdua (xifratge en trànsit, control d'accessos, còpies de seguretat)." }
+    ]
+  },
+  "cookiesPolicy": {
+    "title": "Política de galetes",
+    "updated": "14 de juny de 2026",
+    "intro": "Aquest web utilitza galetes i tecnologies similars per millorar l'experiència i entendre com es fa servir el lloc. A continuació t'expliquem quines galetes fem servir i com gestionar-les.",
+    "sections": [
+      { "h": "1. Què són les galetes?", "p": "Les galetes són petits arxius de text que un lloc web desa al teu navegador per recordar informació sobre tu (idioma, sessió, preferències)." },
+      { "h": "2. Galetes que fem servir", "p": "Essencials: necessàries per al funcionament del lloc (sessió admin, preferència d'idioma, consentiment de galetes). No es poden desactivar.\n\nAnalítiques (opcionals): ens permeten conèixer de forma anònima com interactuen els visitants amb el web. Només s'activen si les acceptes.\n\nMàrqueting (opcionals): actualment no fem servir galetes de màrqueting/publicitat." },
+      { "h": "3. Com gestionar-les", "p": "Pots acceptar, rebutjar o configurar les galetes des del bàner que apareix en entrar per primera vegada. També pots canviar la teva decisió en qualsevol moment esborrant les dades del navegador. El teu consentiment es desa al localStorage durant 12 mesos." },
+      { "h": "4. Galetes de tercers", "p": "Aquest web no integra per defecte serveis de tercers (Google Analytics, Facebook Pixel, etc.). Si s'integren en el futur, es reflectiran en aquesta política i requeriran el teu consentiment previ." }
+    ]
+  },
+  "legalNotice": {
+    "title": "Avís legal",
+    "updated": "14 de juny de 2026",
+    "intro": "En compliment de l'article 10 de la Llei 34/2002 de Serveis de la Societat de la Informació i de Comerç Electrònic (LSSI-CE), et facilitem a continuació la informació legal relativa a aquest lloc web.",
+    "sections": [
+      { "h": "1. Titular del lloc", "p": "Estudi Martí Riba (Martí Riba)\nDomicili: Barcelona, Catalunya\nEmail: hola@martiriba.com" },
+      { "h": "2. Objecte", "p": "Aquest lloc web té com a finalitat presentar el portafolis professional de l'il·lustrador Martí Riba i facilitar el contacte amb possibles clients." },
+      { "h": "3. Propietat intel·lectual", "p": "Totes les il·lustracions, textos, imatges i elements gràfics d'aquest web són propietat de Martí Riba o dels seus respectius autors, i estan protegits per la legislació sobre propietat intel·lectual. Queda prohibida la seva reproducció total o parcial sense autorització expressa per escrit." },
+      { "h": "4. Responsabilitat", "p": "El titular no es fa responsable dels danys i perjudicis que es puguin derivar de l'ús de la informació continguda en aquest web, ni de la indisponibilitat temporal de la mateixa per motius tècnics." },
+      { "h": "5. Legislació aplicable i jurisdicció", "p": "La relació entre l'usuari i el titular es regirà per la legislació espanyola. Per a qualsevol controvèrsia, les parts se sotmeten als Jutjats i Tribunals de Barcelona." }
+    ]
   },
   "admin": {
     "login": "Entrar",
