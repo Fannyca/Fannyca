@@ -56,18 +56,18 @@ export default function StyleSection({ artworks = [] }) {
         {/* Columna visual — muestras del estilo */}
         <div className="lg:col-span-6 grid grid-cols-2 gap-3 lg:gap-4 self-stretch">
           {samples[0] && (
-            <div className="row-span-2 overflow-hidden bg-[var(--ink-soft)]">
-              <img src={samples[0].image_url} alt={samples[0].title} className="w-full h-full object-cover grayscale-[5%]" />
+            <div className="row-span-2 overflow-hidden bg-[var(--ink-soft)] flex items-center justify-center p-3">
+              <img src={samples[0].image_url} alt={samples[0].title} className="max-w-full max-h-full object-contain" />
             </div>
           )}
           {samples[1] && (
-            <div className="overflow-hidden bg-[var(--ink-soft)] aspect-[4/3]">
-              <img src={samples[1].image_url} alt={samples[1].title} className="w-full h-full object-cover grayscale-[5%]" />
+            <div className="overflow-hidden bg-[var(--ink-soft)] aspect-[4/3] flex items-center justify-center p-3">
+              <img src={samples[1].image_url} alt={samples[1].title} className="max-w-full max-h-full object-contain" />
             </div>
           )}
           {samples[2] && (
-            <div className="overflow-hidden bg-[var(--ink-soft)] aspect-[4/3]">
-              <img src={samples[2].image_url} alt={samples[2].title} className="w-full h-full object-cover grayscale-[5%]" />
+            <div className="overflow-hidden bg-[var(--ink-soft)] aspect-[4/3] flex items-center justify-center p-3">
+              <img src={samples[2].image_url} alt={samples[2].title} className="max-w-full max-h-full object-contain" />
             </div>
           )}
         </div>
