@@ -140,6 +140,9 @@ class ContactCreate(BaseModel):
     email: EmailStr
     subject: Optional[str] = Field(default=None, max_length=160)
     message: str = Field(min_length=1, max_length=4000)
+    project_type: Optional[str] = Field(default=None, max_length=60)   # tipo de proyecto
+    budget: Optional[str] = Field(default=None, max_length=60)         # rango de presupuesto
+    phone: Optional[str] = Field(default=None, max_length=40)          # teléfono opcional
 
 class ContactMessage(ContactCreate):
     id: str
